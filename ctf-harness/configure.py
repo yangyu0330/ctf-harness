@@ -6,7 +6,7 @@ from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
 ROOT = BASE.parent
-TOOLS = ["environment_status", "case_list", "case_create", "case_status", "case_brief_add", "analysis_plan", "artifact_import", "artifact_inspect", "artifact_compare", "observation_add", "evidence_read", "integer_linear_solve", "report_write"]
+TOOLS = ["environment_status", "case_list", "case_create", "case_status", "case_brief_add", "analysis_plan", "artifact_import", "artifact_inspect", "artifact_compare", "observation_add", "evidence_read", "integer_linear_solve", "report_write", "harness_prepare", "harness_record", "harness_resume", "artifact_text"]
 
 
 def main():

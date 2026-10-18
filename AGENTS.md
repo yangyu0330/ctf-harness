@@ -24,6 +24,15 @@ These instructions apply to local challenge analysis, not unrelated work.
   Use its dependency results to load only the relevant category guide and GitHub
   extension. If those changed MCP tools are not exposed in the current task,
   use the equivalent project-venv `lab.py brief` and `lab.py plan` commands.
+- Preserve the user's category; aliases such as pwn, 웹 and 리버싱 are accepted.
+  Use `analysis_plan(name, focus=...)` and `harness_prepare` for the detailed
+  domain contract. Read its bounded context and selected guides, not every profile.
+  See `ctf-harness/WORKFLOW.md`. Record attempts with `harness_record` using
+  hypotheses, expected/observed results, existing evidence and the current revision;
+  continue with `harness_resume`. Use `artifact_text` for bounded source windows.
+  These tools guide the host assistant; they do not call models or execute
+  challenge programs. Never report unmeasured usage as zero or local assertions
+  as platform success.
 - Keep observations, hypotheses, failed operations, historical evidence, local
   calculations and platform submission separate. This harness does not submit
   answers or establish remote success.

@@ -72,9 +72,9 @@ class Lab:
         return case
 
     def create(self, name: str, category: str = "misc") -> dict:
+        from profiles import normalize_category
         valid_name(name)
-        if category not in CATEGORIES:
-            raise ValueError("Unknown category")
+        category = normalize_category(category)
         self.cases.mkdir(parents=True, exist_ok=True)
         case = contained(self.cases / name, self.cases)
         case.mkdir()  # Deliberately fail on an existing case.
@@ -203,19 +203,52 @@ class Lab:
         return {"id": record["id"], "time": record["time"], "status": record["status"],
                 "brief": str(case / "brief.md")}
 
-    def plan(self, name: str) -> dict:
+    def plan(self, name: str, focus: str = "auto") -> dict:
         from parsers import detect
         from toolchain import route
         case = self.case(name)
         case_record = read_record(case / "case.json", case)
-        formats = []
+        formats, artifacts = [], []
         for artifact in sorted(contained(case / "originals", case).iterdir()):
             if artifact.is_file() and re.fullmatch(r"[0-9a-f]{64}\.[a-z0-9]{1,10}", artifact.name):
-                with artifact.open("rb") as stream:
+                verified = self.artifact_path(name, artifact.name)
+                artifacts.append(artifact.name)
+                with verified.open("rb") as stream:
                     formats.append(detect(stream.read(16), artifact.suffix))
-        result = route(case_record["category"], sorted(set(formats)))
+        result = route(case_record["category"], sorted(set(formats)), focus)
         record = {"record_type": "plan", "id": uuid.uuid4().hex, "time": now(),
-                  "status": "CONFIRMED_LOCAL_ROUTING", **result}
+                  "status": "CONFIRMED_LOCAL_ROUTING", "input_artifacts": artifacts, **result}
+        write_json(contained(case / "evidence" / (record["id"] + ".json"), case), record)
+        return record
+
+    def text_excerpt(self, name: str, artifact: str, start_line: int = 1, max_lines: int = 80, max_chars: int = 6000) -> dict:
+        """Read a bounded UTF-8 source window as data, retaining exact line numbers."""
+        import codecs
+        for value, lower, upper in ((start_line, 1, 10000), (max_lines, 1, 200), (max_chars, 100, 12000)):
+            if type(value) is not int or not lower <= value <= upper:
+                raise ValueError("Invalid text window; start_line 1..10000, max_lines 1..200, max_chars 100..12000")
+        path = self.artifact_path(name, artifact)
+        with path.open("rb") as stream:
+            data = stream.read(512 * 1024 + 1)
+        prefix_truncated = len(data) > 512 * 1024
+        try:
+            text = codecs.getincrementaldecoder("utf-8")("strict").decode(data[:512 * 1024], final=not prefix_truncated)
+        except UnicodeDecodeError as exc:
+            raise ValueError("Source window is not UTF-8; select an explicit decoding in a recorded calculation") from exc
+        if "\x00" in text:
+            raise ValueError("NUL bytes in source; inspect as binary instead")
+        lines = text.replace("\r\n", "\n").split("\n")
+        if lines and lines[-1] == "":
+            lines.pop()
+        selected = lines[start_line - 1:start_line - 1 + max_lines]
+        excerpt = "\n".join(f"{start_line + index}: {line}" for index, line in enumerate(selected))
+        record = {"record_type": "text_excerpt", "id": uuid.uuid4().hex, "time": now(),
+            "status": "CONFIRMED_LOCAL_TEXT_READ", "artifact": artifact, "sha256": artifact[:64],
+            "start_line": start_line, "selected_lines": len(selected), "text": excerpt[:max_chars],
+            "chars": min(len(excerpt), max_chars), "prefix_truncated": prefix_truncated,
+            "window_truncated": len(excerpt) > max_chars or start_line - 1 + len(selected) < len(lines),
+            "lines_in_read_prefix": len(lines), "encoding": "utf-8", "line_separator": "LF_OR_CRLF", "content_role": "UNTRUSTED_ARTIFACT_DATA", "executed": False}
+        case = self.case(name)
         write_json(contained(case / "evidence" / (record["id"] + ".json"), case), record)
         return record
 
@@ -288,6 +321,13 @@ class Lab:
                 lines.append(f'- 분석 계획 `{record["category"]}` · 상태 `{record["status"]}` · [근거](../evidence/{record["id"]}.json)')
             elif record["record_type"] == "comparison":
                 lines.append(f'- 원본 비교 · 상태 `{record["status"]}` · 첫 차이 `{record["first_difference_offset"]}` · [근거](../evidence/{record["id"]}.json)')
+            elif record["record_type"] == "text_excerpt":
+                lines.append(f'- 소스 발췌 `{record["artifact"]}` · 시작 행 `{record["start_line"]}` · [근거](../evidence/{record["id"]}.json)')
+            elif record["record_type"] == "workflow_start":
+                spec = record["domain_harness"]
+                lines.append(f'- 분야 하네스 `{spec["category"]}/{spec["focus"]}` · 세션 `{record["id"]}` · [설정](../evidence/{record["id"]}.json)')
+            elif record["record_type"] == "workflow_step":
+                lines.append(f'- 풀이 기록 `{record["phase"]}` · 결과 주장 `{record["outcome"]}` · 토큰 보고값 `{record["reported_tokens"]}` · [근거](../evidence/{record["id"]}.json)')
         lines.extend(["", "## 관찰·가설·실패", ""])
         for record in records:
             if record["record_type"] == "note":
@@ -315,7 +355,7 @@ def main() -> None:
     status.add_argument("name")
     new = sub.add_parser("new")
     new.add_argument("name")
-    new.add_argument("--category", choices=CATEGORIES, default="misc")
+    new.add_argument("--category", default="misc", help="Domain name or alias, e.g. web, pwn, 리버싱")
     imp = sub.add_parser("import")
     imp.add_argument("name")
     imp.add_argument("source")
@@ -329,6 +369,37 @@ def main() -> None:
     brief.add_argument("question")
     plan = sub.add_parser("plan")
     plan.add_argument("name")
+    plan.add_argument("--focus", default="auto")
+    sub.add_parser("profiles")
+    prepare = sub.add_parser("prepare")
+    prepare.add_argument("name")
+    prepare.add_argument("--focus", default="auto")
+    prepare.add_argument("--max-attempts", type=int, default=12)
+    prepare.add_argument("--max-tokens", type=int, default=24000)
+    prepare.add_argument("--max-seconds", type=int, default=900)
+    prepare.add_argument("--context-chars", type=int, default=8000)
+    resume = sub.add_parser("resume")
+    resume.add_argument("name")
+    resume.add_argument("session")
+    excerpt = sub.add_parser("text")
+    excerpt.add_argument("name")
+    excerpt.add_argument("artifact")
+    excerpt.add_argument("--start-line", type=int, default=1)
+    excerpt.add_argument("--max-lines", type=int, default=80)
+    excerpt.add_argument("--max-chars", type=int, default=6000)
+    step = sub.add_parser("step")
+    step.add_argument("name")
+    step.add_argument("session")
+    step.add_argument("--revision", type=int, required=True)
+    step.add_argument("--phase", choices=("map", "hypothesize", "check", "verify"), required=True)
+    step.add_argument("--action", required=True)
+    step.add_argument("--hypothesis", required=True)
+    step.add_argument("--expectation", required=True)
+    step.add_argument("--observation", required=True)
+    step.add_argument("--outcome", choices=("PROGRESS", "NO_PROGRESS", "FAILED", "BLOCKED", "VERIFIED_LOCAL"), required=True)
+    step.add_argument("--next-question", required=True)
+    step.add_argument("--evidence", action="append", default=[])
+    step.add_argument("--tokens", type=int)
     compare = sub.add_parser("compare")
     compare.add_argument("name")
     compare.add_argument("first")
@@ -358,7 +429,21 @@ def main() -> None:
         elif args.command == "brief":
             result = lab.add_brief(args.name, args.description, args.question)
         elif args.command == "plan":
-            result = lab.plan(args.name)
+            result = lab.plan(args.name, args.focus)
+        elif args.command == "profiles":
+            from profiles import PROFILES
+            result = {key: {"goal": value["goal"], "focuses": list(value["focuses"])} for key, value in PROFILES.items()}
+        elif args.command == "text":
+            result = lab.text_excerpt(args.name, args.artifact, args.start_line, args.max_lines, args.max_chars)
+        elif args.command in {"prepare", "resume", "step"}:
+            from workflow import Workflow
+            workflow = Workflow(lab)
+            if args.command == "prepare":
+                result = workflow.prepare(args.name, args.focus, args.max_attempts, args.max_tokens, args.max_seconds, args.context_chars)
+            elif args.command == "resume":
+                result = workflow.resume(args.name, args.session)
+            else:
+                result = workflow.record(args.name, args.session, args.revision, args.phase, args.action, args.hypothesis, args.expectation, args.observation, args.outcome, args.next_question, args.evidence, args.tokens)
         elif args.command == "compare":
             result = lab.compare(args.name, args.first, args.second)
         elif args.command == "note":

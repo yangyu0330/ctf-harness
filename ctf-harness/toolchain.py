@@ -146,9 +146,9 @@ def command_status() -> dict:
     return result
 
 
-def route(category: str, artifact_formats: list[str] | None = None) -> dict:
-    if category not in ROUTES:
-        raise ValueError("Unknown category")
+def route(category: str, artifact_formats: list[str] | None = None, focus: str = "auto") -> dict:
+    from profiles import normalize_category, profile
+    category = normalize_category(category)
     packages, commands = package_status(), command_status()
     selected = ROUTES[category]
     formats = artifact_formats or []
@@ -161,6 +161,7 @@ def route(category: str, artifact_formats: list[str] | None = None) -> dict:
         skills.append({"name": name, "path": str(path), "status": "AVAILABLE" if path.is_file() else "MISSING"})
     return {
         "category": category,
+        "domain_harness": profile(category, focus, formats),
         "artifact_formats": formats,
         "guide": {"path": str(ROOT / selected["guide"]),
                   "status": "AVAILABLE" if (ROOT / selected["guide"]).is_file() else "MISSING"},

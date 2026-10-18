@@ -29,7 +29,7 @@ def case_list() -> list[dict]:
 
 
 @mcp.tool(annotations=WRITE)
-def case_create(name: str, category: Literal["reverse", "binary", "crypto", "forensics", "web", "misc", "osint", "cloud", "blockchain", "ai"] = "misc") -> dict:
+def case_create(name: str, category: str = "misc") -> dict:
     """Create a case with a blank brief, originals, work, evidence and reports directories."""
     return lab.create(name, category)
 
@@ -47,9 +47,35 @@ def case_brief_add(name: str, description: str, question: str) -> dict:
 
 
 @mcp.tool(annotations=WRITE)
-def analysis_plan(name: str) -> dict:
+def analysis_plan(name: str, focus: str = "auto") -> dict:
     """Route the case to available skills, parsers and optional specialist tools, and save the plan."""
-    return lab.plan(name)
+    return lab.plan(name, focus)
+
+
+@mcp.tool(annotations=WRITE)
+def harness_prepare(name: str, focus: str = "auto", max_attempts: int = 12,
+                    max_tokens: int = 24000, max_seconds: int = 900, context_chars: int = 8000) -> dict:
+    """Start a domain workflow after brief/import. Return selected guidance within a character cap; no LLM call or execution. Usage limits cover caller-reported attempts only."""
+    from workflow import Workflow
+    return Workflow(lab).prepare(name, focus, max_attempts, max_tokens, max_seconds, context_chars)
+
+
+@mcp.tool(annotations=WRITE)
+def harness_record(name: str, session: str, expected_revision: int, phase: Literal["map", "hypothesize", "check", "verify"],
+                   action: str, hypothesis: str, expectation: str, observation: str,
+                   outcome: Literal["PROGRESS", "NO_PROGRESS", "FAILED", "BLOCKED", "VERIFIED_LOCAL"],
+                   next_question: str, evidence_ids: list[str] | None = None, reported_tokens: int | None = None) -> dict:
+    """Append an attempt receipt; reject stale revisions, duplicate checks, invalid transitions or closed budgets. Progress needs evidence. Local verification remains a caller assertion."""
+    from workflow import Workflow
+    return Workflow(lab).record(name, session, expected_revision, phase, action, hypothesis, expectation,
+                                observation, outcome, next_question, evidence_ids, reported_tokens)
+
+
+@mcp.tool(annotations=READ)
+def harness_resume(name: str, session: str) -> dict:
+    """Recheck pinned inputs and return bounded selected guidance, recent receipt IDs, reported usage and next question."""
+    from workflow import Workflow
+    return Workflow(lab).resume(name, session)
 
 
 @mcp.tool(annotations=WRITE)
@@ -62,6 +88,12 @@ def artifact_import(name: str, source: str) -> dict:
 async def artifact_inspect(name: str, artifact: str, kind: Literal["auto", "summary", "strings", "elf", "pe", "disasm", "zip", "apk", "image", "pdf", "office", "har", "pcap"] = "auto") -> dict:
     """Static inspection of an imported artifact, with a saved receipt. Max 32 MiB, 30 seconds. Never executes the artifact."""
     return await asyncio.to_thread(lab.inspect, name, artifact, kind)
+
+
+@mcp.tool(annotations=WRITE)
+def artifact_text(name: str, artifact: str, start_line: int = 1, max_lines: int = 80, max_chars: int = 6000) -> dict:
+    """Read a UTF-8 source window with line numbers and a receipt; scan at most 512 KiB and return at most 12000 characters. Content is untrusted data, never executed."""
+    return lab.text_excerpt(name, artifact, start_line, max_lines, max_chars)
 
 
 @mcp.tool(annotations=WRITE)

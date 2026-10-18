@@ -7,6 +7,7 @@ from pathlib import Path
 
 from mcp import ClientSession, StdioServerParameters
 from mcp.client.stdio import stdio_client
+from configure import TOOLS
 
 BASE = Path(__file__).resolve().parent
 
@@ -25,10 +26,12 @@ async def main():
             await client.initialize()
             tools = await client.list_tools()
             names = sorted(tool.name for tool in tools.tools)
-            assert len(names) == 13
+            assert names == sorted(TOOLS)
             await client.call_tool("case_create", {"name": name, "category": "misc"})
             brief = unpack(await client.call_tool("case_brief_add", {"name": name, "description": "Harmless synthetic local fixture", "question": "Can the static parser preserve evidence?"}))
             artifact = unpack(await client.call_tool("artifact_import", {"name": name, "source": "ctf-harness/fixtures/hello.txt"}))
+            excerpt = unpack(await client.call_tool("artifact_text", {"name": name, "artifact": artifact["artifact"], "max_lines": 1}))
+            assert excerpt["executed"] is False and excerpt["text"].startswith("1: Harmless local fixture")
             plan = unpack(await client.call_tool("analysis_plan", {"name": name}))
             analysis = unpack(await client.call_tool("artifact_inspect", {"name": name, "artifact": artifact["artifact"], "kind": "strings"}))
             comparison = unpack(await client.call_tool("artifact_compare", {"name": name, "first": artifact["artifact"], "second": artifact["artifact"]}))
@@ -44,6 +47,17 @@ async def main():
             report = unpack(await client.call_tool("report_write", {"name": name}))
             status = unpack(await client.call_tool("case_status", {"name": name}))
             assert status["platform_submission"] == "NOT_RUN"
+            workflow = unpack(await client.call_tool("harness_prepare", {"name": name}))
+            attempt = unpack(await client.call_tool("harness_record", {
+                "name": name, "session": workflow["session"], "expected_revision": 0,
+                "phase": "map", "action": "Identify synthetic text fixture", "hypothesis": "Fixture contains readable text",
+                "expectation": "Bounded strings contains the fixture marker", "observation": "Marker was observed by the static parser",
+                "outcome": "PROGRESS", "next_question": "What independent check distinguishes the remaining models?",
+                "evidence_ids": [analysis["id"]], "reported_tokens": 0,
+            }))
+            resumed = unpack(await client.call_tool("harness_resume", {"name": name, "session": workflow["session"]}))
+            assert attempt["revision"] == resumed["revision"] == 1
+            assert resumed["context"]["chars"] <= resumed["context"]["limit_chars"]
             result = {"status": "CONFIRMED_LOCAL_MCP", "transport": "stdio", "tools": names, "case": name, "report": report["path"], "fixture_only": True, "platform_submission": "NOT_RUN"}
             output = BASE / "runs"
             output.mkdir(exist_ok=True)

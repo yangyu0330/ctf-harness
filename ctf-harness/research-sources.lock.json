@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-10-19",
+  "scope": "Selected README and source files only, not an exhaustive source/security audit or a performance reproduction",
+  "implementation": "Independently authored domain contracts, context windows and append-only workflows; no new third-party runtime dependency",
+  "repositories": [
+    {
+      "repository": "https://github.com/ljagiello/ctf-skills",
+      "commit": "3bb6bad1a06664840d07b6e1e69bf19e6ca4672d",
+      "license_observed": "MIT",
+      "archived_observed": false,
+      "decision": "DESIGN_ADAPTED",
+      "adoption": "Explicit domain dispatcher and lazy specialization; no upstream skill installed",
+      "upstream_execution": "NOT_RUN",
+      "copied_upstream_code": false,
+      "reviewed_files": [
+        {
+          "path": "solve-challenge/SKILL.md",
+          "url": "https://raw.githubusercontent.com/ljagiello/ctf-skills/3bb6bad1a06664840d07b6e1e69bf19e6ca4672d/solve-challenge/SKILL.md",
+          "sha256": "6b8a4be91a93c6a2431837b7405cedafa89fd091727ba646eccf4c99ffa4f83e",
+          "bytes": 10798
+        },
+        {
+          "path": "ctf-web/SKILL.md",
+          "url": "https://raw.githubusercontent.com/ljagiello/ctf-skills/3bb6bad1a06664840d07b6e1e69bf19e6ca4672d/ctf-web/SKILL.md",
+          "sha256": "e2c79ee49e1c885f1b3d2e0613b5fcd6e0e34803b8671b9244c71835b027c5f4",
+          "bytes": 14077
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://raw.githubusercontent.com/ljagiello/ctf-skills/3bb6bad1a06664840d07b6e1e69bf19e6ca4672d/LICENSE",
+          "sha256": "25fb2cfc684b4f1e510e8ecf2deeeedfe9ee80ebae4c41b806baa439857a394b",
+          "bytes": 1072
+        }
+      ]
+    },
+    {
+      "repository": "https://github.com/nimosocute/ctf-codex-toolkit",
+      "commit": "55d85c263d331e20af0b9546cc767b598b308ae1",
+      "license_observed": "MIT",
+      "archived_observed": false,
+      "decision": "DESIGN_ADAPTED",
+      "adoption": "Per-case handoff and missing-tool awareness; no global Kali bootstrap or auto-install copied",
+      "upstream_execution": "NOT_RUN",
+      "copied_upstream_code": false,
+      "reviewed_files": [
+        {
+          "path": "payload/home-codex/skills/solve-challenge/SKILL.md",
+          "url": "https://raw.githubusercontent.com/nimosocute/ctf-codex-toolkit/55d85c263d331e20af0b9546cc767b598b308ae1/payload/home-codex/skills/solve-challenge/SKILL.md",
+          "sha256": "1810fbe87933e8541d1875707afdf6b6ad432700533949b3576d2ee3ad1291d5",
+          "bytes": 11609
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://raw.githubusercontent.com/nimosocute/ctf-codex-toolkit/55d85c263d331e20af0b9546cc767b598b308ae1/LICENSE",
+          "sha256": "1e45c1d88fd5d0ac1149ea9c2518ef3744aca741fd3394935047ff7316394322",
+          "bytes": 1087
+        }
+      ]
+    },
+    {
+      "repository": "https://github.com/0ca/BoxPwnr",
+      "commit": "6e2778ce6741b2f1755b4cfbc5ea37b663b1399c",
+      "license_observed": "AGPL-3.0",
+      "archived_observed": false,
+      "decision": "DESIGN_ADAPTED",
+      "adoption": "Separate solver orchestration, attempt budgets and trace accounting; no AGPL implementation copied",
+      "upstream_execution": "NOT_RUN",
+      "copied_upstream_code": false,
+      "reviewed_files": [
+        {
+          "path": "src/boxpwnr/core/orchestrator.py",
+          "url": "https://raw.githubusercontent.com/0ca/BoxPwnr/6e2778ce6741b2f1755b4cfbc5ea37b663b1399c/src/boxpwnr/core/orchestrator.py",
+          "sha256": "e931eb110d750cb04d422a8d8fc8eca7464ee7a676024047054da4fe8870113e",
+          "bytes": 61861
+        },
+        {
+          "path": "src/boxpwnr/solvers/base_solver.py",
+          "url": "https://raw.githubusercontent.com/0ca/BoxPwnr/6e2778ce6741b2f1755b4cfbc5ea37b663b1399c/src/boxpwnr/solvers/base_solver.py",
+          "sha256": "8d061d4800df25bf479c8a257c2dbac1559fb393d05910fa6e48dcb7b5fb5b50",
+          "bytes": 4213
+        },
+        {
+          "path": "src/boxpwnr/core/deadline.py",
+          "url": "https://raw.githubusercontent.com/0ca/BoxPwnr/6e2778ce6741b2f1755b4cfbc5ea37b663b1399c/src/boxpwnr/core/deadline.py",
+          "sha256": "39e4a454eb58e6ac79f411b2c4bdc75042636d4e5d235aade2747d7274de401c",
+          "bytes": 5114
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://raw.githubusercontent.com/0ca/BoxPwnr/6e2778ce6741b2f1755b4cfbc5ea37b663b1399c/LICENSE",
+          "sha256": "20b067f86de375aae6db0f283ab2e65de24d537733b89bd58432c101259d84cf",
+          "bytes": 34522
+        }
+      ]
+    },
+    {
+      "repository": "https://github.com/chainreactors/tinyctfer",
+      "commit": "11881fae68ef7740f362e9a7a58e5003cdb3df7e",
+      "license_observed": null,
+      "archived_observed": false,
+      "decision": "REFERENCE_ONLY",
+      "adoption": "Micro-intent/context economy; no license identified, no code copied or executed",
+      "upstream_execution": "NOT_RUN",
+      "copied_upstream_code": false,
+      "reviewed_files": [
+        {
+          "path": "tinyctfer.py",
+          "url": "https://raw.githubusercontent.com/chainreactors/tinyctfer/11881fae68ef7740f362e9a7a58e5003cdb3df7e/tinyctfer.py",
+          "sha256": "33452cb9e773b2ffe9aa7d1324a4850cdfd8a6cb6ad42ca4ae8a31da85d6c313",
+          "bytes": 4069
+        },
+        {
+          "path": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/chainreactors/tinyctfer/11881fae68ef7740f362e9a7a58e5003cdb3df7e/pyproject.toml",
+          "sha256": "cd1c2193fd0bbf026f0bb3a5e9a988326c395ae79b606b4b1542d69714b5f913",
+          "bytes": 177
+        }
+      ]
+    },
+    {
+      "repository": "https://github.com/GreyDGL/PentestGPT",
+      "commit": "e8b1bb77d1ac00329675cec3b060aba971ec1ac8",
+      "license_observed": "MIT",
+      "archived_observed": false,
+      "decision": "DESIGN_ADAPTED",
+      "adoption": "Typed phases, revision checks and persistent state; independently authored append-only receipts",
+      "upstream_execution": "NOT_RUN",
+      "copied_upstream_code": false,
+      "reviewed_files": [
+        {
+          "path": "pentestgpt_agent/src/pentestgpt_agent/plan.py",
+          "url": "https://raw.githubusercontent.com/GreyDGL/PentestGPT/e8b1bb77d1ac00329675cec3b060aba971ec1ac8/pentestgpt_agent/src/pentestgpt_agent/plan.py",
+          "sha256": "b1bf5ef36f19787917033e2b37d5da22481d0e85028a934ac0afb1ead211eb19",
+          "bytes": 12928
+        },
+        {
+          "path": "pentestgpt_agent/src/pentestgpt_agent/memory.py",
+          "url": "https://raw.githubusercontent.com/GreyDGL/PentestGPT/e8b1bb77d1ac00329675cec3b060aba971ec1ac8/pentestgpt_agent/src/pentestgpt_agent/memory.py",
+          "sha256": "a2baa5e97f20edac999ebcaa23210a3e7c01adf99766c980736c79b18c5c55a3",
+          "bytes": 37237
+        },
+        {
+          "path": "LICENSE.md",
+          "url": "https://raw.githubusercontent.com/GreyDGL/PentestGPT/e8b1bb77d1ac00329675cec3b060aba971ec1ac8/LICENSE.md",
+          "sha256": "980fb30b5ba64d63bf64e774924402aa99f87cf222f72d28dd4ec9530cbcca25",
+          "bytes": 1063
+        }
+      ]
+    },
+    {
+      "repository": "https://github.com/NYU-LLM-CTF/nyuctf_agents",
+      "commit": "612190f298ae9e604f00370019beed4ba1f372f6",
+      "license_observed": "MIT",
+      "archived_observed": false,
+      "decision": "DESIGN_ADAPTED",
+      "adoption": "Domain-specific configurations and separate planning/checking roles; no agent swarm installed",
+      "upstream_execution": "NOT_RUN",
+      "copied_upstream_code": false,
+      "reviewed_files": [
+        {
+          "path": "configs/dcipher/web_planner_executor.yaml",
+          "url": "https://raw.githubusercontent.com/NYU-LLM-CTF/nyuctf_agents/612190f298ae9e604f00370019beed4ba1f372f6/configs/dcipher/web_planner_executor.yaml",
+          "sha256": "5259b591b00535c4c716181920bae7063957e6189916262278557ed0c0048d62",
+          "bytes": 734
+        },
+        {
+          "path": "configs/dcipher/crypto_planner_executor.yaml",
+          "url": "https://raw.githubusercontent.com/NYU-LLM-CTF/nyuctf_agents/612190f298ae9e604f00370019beed4ba1f372f6/configs/dcipher/crypto_planner_executor.yaml",
+          "sha256": "0bea33ba5cfdeb9d2b320b2e547116b4f9f7405a36259582d7cd312092b70490",
+          "bytes": 740
+        },
+        {
+          "path": "configs/dcipher/prompts/web_planner_prompt.yaml",
+          "url": "https://raw.githubusercontent.com/NYU-LLM-CTF/nyuctf_agents/612190f298ae9e604f00370019beed4ba1f372f6/configs/dcipher/prompts/web_planner_prompt.yaml",
+          "sha256": "6030f7c96fffddfce3198ace128888885f0e23312609910d78696e7bf253da49",
+          "bytes": 3075
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://raw.githubusercontent.com/NYU-LLM-CTF/nyuctf_agents/612190f298ae9e604f00370019beed4ba1f372f6/LICENSE",
+          "sha256": "ffe785deace99260d447a9ed1e682d128da6942977701677528354315e0b506b",
+          "bytes": 1107
+        }
+      ]
+    },
+    {
+      "repository": "https://github.com/protectai/vulnhuntr",
+      "commit": "ead88c5adba4279dae5c56d65124c530a9a1c5ae",
+      "license_observed": "AGPL-3.0",
+      "archived_observed": false,
+      "decision": "DESIGN_ADAPTED",
+      "adoption": "Request only relevant source context; independent bounded line-window reader, no engine copied",
+      "upstream_execution": "NOT_RUN",
+      "copied_upstream_code": false,
+      "reviewed_files": [
+        {
+          "path": "vulnhuntr/__main__.py",
+          "url": "https://raw.githubusercontent.com/protectai/vulnhuntr/ead88c5adba4279dae5c56d65124c530a9a1c5ae/vulnhuntr/__main__.py",
+          "sha256": "300f74fd492626da1a359a409983c6e03aff07b326d72dd70ffca5d4fb0a27e4",
+          "bytes": 21252
+        },
+        {
+          "path": "vulnhuntr/symbol_finder.py",
+          "url": "https://raw.githubusercontent.com/protectai/vulnhuntr/ead88c5adba4279dae5c56d65124c530a9a1c5ae/vulnhuntr/symbol_finder.py",
+          "sha256": "ac62f66226ce3f046fd9f1936c02ec64a7662ac5b7e35e0b544583f8c4ad87dd",
+          "bytes": 12276
+        },
+        {
+          "path": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/protectai/vulnhuntr/ead88c5adba4279dae5c56d65124c530a9a1c5ae/pyproject.toml",
+          "sha256": "076f78f0ebedf043af71b1fda3c0eb7ec93983f6a12466ccfaf11388652eb6dd",
+          "bytes": 536
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://raw.githubusercontent.com/protectai/vulnhuntr/ead88c5adba4279dae5c56d65124c530a9a1c5ae/LICENSE",
+          "sha256": "4df3c306dddaaf4baffdff5ca820cc679ac8cd6dc263c6a74517783e42fa7a3b",
+          "bytes": 34522
+        }
+      ]
+    }
+  ],
+  "skill_candidate_checks": [
+    {
+      "target": "ljagiello--ctf-skills",
+      "scanner": {
+        "name": "agent-skillguard",
+        "version": "0.1.5"
+      },
+      "scan": {
+        "root": ".",
+        "files_scanned": 2,
+        "bytes_scanned": 24875,
+        "scan_digest_sha256": "789c0768300d975f20e30a4a40e25870a40358e0280c1bb8cde8f7278da54718",
+        "rule_pack": "default-rules.json",
+        "rule_count": 8,
+        "minimum_severity": "low",
+        "symlinks_followed": false
+      },
+      "summary": {
+        "active_findings": 1,
+        "suppressed_findings": 0,
+        "by_severity": {
+          "low": 0,
+          "medium": 0,
+          "high": 0,
+          "critical": 1
+        },
+        "result": "review_required"
+      },
+      "decision": "Not installed; no suppressions added; see upgrade report for contextual review"
+    },
+    {
+      "target": "nimosocute--ctf-codex-toolkit",
+      "scanner": {
+        "name": "agent-skillguard",
+        "version": "0.1.5"
+      },
+      "scan": {
+        "root": ".",
+        "files_scanned": 1,
+        "bytes_scanned": 11609,
+        "scan_digest_sha256": "1041376a52c77e62d71038a763946f82acb7d178966371d06b65826ca4bb2934",
+        "rule_pack": "default-rules.json",
+        "rule_count": 8,
+        "minimum_severity": "low",
+        "symlinks_followed": false
+      },
+      "summary": {
+        "active_findings": 0,
+        "suppressed_findings": 0,
+        "by_severity": {
+          "low": 0,
+          "medium": 0,
+          "high": 0,
+          "critical": 0
+        },
+        "result": "no_actionable_findings"
+      },
+      "decision": "Not installed; no suppressions added; see upgrade report for contextual review"
+    }
+  ]
+}
