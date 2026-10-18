@@ -1,0 +1,9 @@
+{
+  "browser": {
+    "browserName": "chromium",
+    "isolated": true,
+    "launchOptions": { "channel": "msedge", "headless": true },
+    "contextOptions": { "serviceWorkers": "block" }
+  },
+  "network": { "allowedOrigins": ["http://127.0.0.1:8765"] }
+}

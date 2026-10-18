@@ -1,0 +1,9 @@
+{
+  "name": "ctf-local-browser",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Project-local Playwright CLI for local browser observation",
+  "dependencies": {
+    "@playwright/cli": "0.1.19"
+  }
+}

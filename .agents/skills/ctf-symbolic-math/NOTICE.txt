@@ -1,0 +1,14 @@
+Adapted from K-Dense-AI/scientific-agent-skills by K-Dense Inc. and contributors.
+Pinned commit: 330c8e764435a731eff571e3efdda70b363d0792
+Source: https://github.com/K-Dense-AI/scientific-agent-skills/tree/330c8e764435a731eff571e3efdda70b363d0792
+License for this adapted component: MIT; see LICENSE.
+Adaptation date: 2026-09-15. Local adapter text and selected references are modified.
+Changes:
+- Selected mathematical sections; omitted physics, code generation and unrelated tutorials
+- Corrected nonexistent invertibility API and underdetermined-system solve example
+- Added domain, exactness and untrusted-expression constraints
+Selected source material:
+- skills/sympy/references/core-capabilities.md: Symbols and basic operations; equation solving
+- skills/sympy/references/matrices-linear-algebra.md: Basic operations; advanced linear algebra; eigenvalues; solving linear systems with corrected API usage
+- skills/sympy/references/advanced-topics.md: Number theory; combinatorics; polynomials
+This component's license does not replace licenses of other workspace files.

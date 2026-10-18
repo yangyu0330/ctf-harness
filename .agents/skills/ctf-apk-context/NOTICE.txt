@@ -1,0 +1,12 @@
+Adapted from NUSGreyhats/ctf-agent-workstation by NUS Greyhats and contributors.
+Pinned commit: 129a7902b0241c20469f21ea544b6973d995556b
+Source: https://github.com/NUSGreyhats/ctf-agent-workstation/tree/129a7902b0241c20469f21ea544b6973d995556b
+License for this adapted component: GPL-3.0; see LICENSE.
+Adaptation date: 2026-09-15. Local adapter text and selected references are modified.
+Changes:
+- Omitted runtime hooking, app execution and repackaging
+- Replaced Claude absolute paths and removed force-overwrite flag
+- Corrected JNI export guarantee, native-library heuristic and first-library selection
+Selected source material:
+- skills/tools/apk-analysis/SKILL.md: Static apktool/jadx/native sections, corrected JNI and paths
+This component's license does not replace licenses of other workspace files.

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "tools": [
+    {
+      "name": "sleuthkit",
+      "version": "4.15.0",
+      "kind": "zip",
+      "url": "https://github.com/sleuthkit/sleuthkit/releases/download/sleuthkit-4.15.0/sleuthkit-4.15.0-win32.zip",
+      "sha256": "c2ebab8105b893d97bd8ce35b88e01985e2a106efc97f03adf95840a631b20ce",
+      "expected_commands": ["mmls.exe", "fls.exe", "icat.exe"]
+    },
+    {
+      "name": "jadx",
+      "version": "1.5.6",
+      "kind": "zip",
+      "url": "https://github.com/skylot/jadx/releases/download/v1.5.6/jadx-1.5.6.zip",
+      "sha256": "545ea2be9c242511bc145755cf4bda2485ade42966e096f8b4d3da2a230e8974",
+      "expected_commands": ["jadx.bat"]
+    },
+    {
+      "name": "apktool",
+      "version": "3.0.3",
+      "kind": "file",
+      "url": "https://github.com/iBotPeaches/Apktool/releases/download/v3.0.3/apktool_3.0.3.jar",
+      "sha256": "dbf930b076c6b9be08d57c449cacefc3bdd6b71ebd59b3066fc0e1f5b14f9423",
+      "expected_commands": ["apktool_3.0.3.jar"]
+    }
+  ]
+}

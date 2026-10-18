@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-09-15",
+  "components": [
+    {
+      "name": "ctf-file-formats",
+      "repo": "NUSGreyhats/ctf-agent-workstation",
+      "commit": "129a7902b0241c20469f21ea544b6973d995556b",
+      "license": "GPL-3.0",
+      "license_path": "LICENSE",
+      "author": "NUS Greyhats and contributors",
+      "sources": [
+        {
+          "source_path": "skills/forensics/file-repair-and-stego/SKILL.md",
+          "installed_path": ".agents/skills/ctf-file-formats/references/formats.md",
+          "selection": "Magic bytes; zsteg; audio spectrogram; static Office/OLE and PDF sections"
+        }
+      ],
+      "changes": [
+        "Omitted password cracking, recursive extraction and macro emulation",
+        "Omitted unbounded PNG-height search and invalid compressed-filesize inference",
+        "Corrected overstrict magic/trailer language; preserved static selected recipes",
+        "Corrected the upstream PDFiD executable name from pdf-id.py to pdfid.py"
+      ],
+      "tool_requirements": "zsteg·SoX·oletools·pdf-parser 등의 지침을 포함한다. 이 확장에서 해당 실행 파일은 설치하지 않는다."
+    },
+    {
+      "name": "ctf-pcap-context",
+      "repo": "NUSGreyhats/ctf-agent-workstation",
+      "commit": "129a7902b0241c20469f21ea544b6973d995556b",
+      "license": "GPL-3.0",
+      "license_path": "LICENSE",
+      "author": "NUS Greyhats and contributors",
+      "sources": [
+        {
+          "source_path": "skills/forensics/pcap-extraction/SKILL.md",
+          "installed_path": ".agents/skills/ctf-pcap-context/references/pcap.md",
+          "selection": "Triage; narrowed file-carving section to one protocol"
+        }
+      ],
+      "changes": [
+        "Omitted credential/hash extraction, wireless cracking, key discovery and HID collection",
+        "Removed suppressed errors and blanket export loops",
+        "Replaced incomplete custom reassembly guidance with explicit completeness conditions"
+      ],
+      "tool_requirements": "tshark·capinfos·tcpflow는 실행 파일 가용성 확인이 필요하다. 기존 dpkt MCP 요약은 재조립 기능이 아니다."
+    },
+    {
+      "name": "ctf-disk-context",
+      "repo": "NUSGreyhats/ctf-agent-workstation",
+      "commit": "129a7902b0241c20469f21ea544b6973d995556b",
+      "license": "GPL-3.0",
+      "license_path": "LICENSE",
+      "author": "NUS Greyhats and contributors",
+      "sources": [
+        {
+          "source_path": "skills/forensics/tsk-disk-recovery/SKILL.md",
+          "installed_path": ".agents/skills/ctf-disk-context/references/disk.md",
+          "selection": "Recovering files; timeline reconstruction without date-range example"
+        }
+      ],
+      "changes": [
+        "Omitted automatic mount/unmount, bulk private-data extraction and unconditional offset-zero fallback",
+        "Corrected sector-byte-block conversion and deleted-entry selection",
+        "Created extraction parent; omitted ambiguous date-range syntax"
+      ],
+      "tool_requirements": "TSK 도구가 필요하다. 이 확장은 디스크 이미지를 마운트하거나 TSK를 설치하지 않는다."
+    },
+    {
+      "name": "ctf-memory-context",
+      "repo": "NUSGreyhats/ctf-agent-workstation",
+      "commit": "129a7902b0241c20469f21ea544b6973d995556b",
+      "license": "GPL-3.0",
+      "license_path": "LICENSE",
+      "author": "NUS Greyhats and contributors",
+      "sources": [
+        {
+          "source_path": "skills/forensics/volatility3-memdump/SKILL.md",
+          "installed_path": ".agents/skills/ctf-memory-context/references/memory.md",
+          "selection": "Metadata rows from plugin table; adapted symbol-matching note"
+        }
+      ],
+      "changes": [
+        "Omitted credential/clipboard/history extraction, process-content dumping and unpinned installers",
+        "Restricted table to metadata; replaced host-kernel naming with captured-build identity",
+        "Corrected psscan-only equals hidden-process inference"
+      ],
+      "tool_requirements": "Volatility 3 실행 환경·심볼은 이 확장에서 설치하지 않는다. 표는 명령 가용성 확인을 대체하지 않는다."
+    },
+    {
+      "name": "ctf-apk-context",
+      "repo": "NUSGreyhats/ctf-agent-workstation",
+      "commit": "129a7902b0241c20469f21ea544b6973d995556b",
+      "license": "GPL-3.0",
+      "license_path": "LICENSE",
+      "author": "NUS Greyhats and contributors",
+      "sources": [
+        {
+          "source_path": "skills/tools/apk-analysis/SKILL.md",
+          "installed_path": ".agents/skills/ctf-apk-context/references/apk.md",
+          "selection": "Static apktool/jadx/native sections, corrected JNI and paths"
+        }
+      ],
+      "changes": [
+        "Omitted runtime hooking, app execution and repackaging",
+        "Replaced Claude absolute paths and removed force-overwrite flag",
+        "Corrected JNI export guarantee, native-library heuristic and first-library selection"
+      ],
+      "tool_requirements": "apktool·jadx·readelf 또는 디컴파일러의 실제 설치 상태를 먼저 확인한다."
+    },
+    {
+      "name": "ctf-symbolic-math",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "commit": "330c8e764435a731eff571e3efdda70b363d0792",
+      "license": "MIT",
+      "license_path": "LICENSE.md",
+      "author": "K-Dense Inc. and contributors",
+      "sources": [
+        {
+          "source_path": "skills/sympy/references/core-capabilities.md",
+          "installed_path": ".agents/skills/ctf-symbolic-math/references/algebra.md",
+          "selection": "Symbols and basic operations; equation solving"
+        },
+        {
+          "source_path": "skills/sympy/references/matrices-linear-algebra.md",
+          "installed_path": ".agents/skills/ctf-symbolic-math/references/matrices.md",
+          "selection": "Basic operations; advanced linear algebra; eigenvalues; solving linear systems with corrected API usage"
+        },
+        {
+          "source_path": "skills/sympy/references/advanced-topics.md",
+          "installed_path": ".agents/skills/ctf-symbolic-math/references/discrete.md",
+          "selection": "Number theory; combinatorics; polynomials"
+        }
+      ],
+      "changes": [
+        "Selected mathematical sections; omitted physics, code generation and unrelated tutorials",
+        "Corrected nonexistent invertibility API and underdetermined-system solve example",
+        "Added domain, exactness and untrusted-expression constraints"
+      ],
+      "tool_requirements": "기존 SymPy를 사용한다. SageMath나 임의 암호 공격 엔진을 설치한 것은 아니다."
+    },
+    {
+      "name": "ctf-graph-analysis",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "commit": "330c8e764435a731eff571e3efdda70b363d0792",
+      "license": "MIT",
+      "license_path": "LICENSE.md",
+      "author": "K-Dense Inc. and contributors",
+      "sources": [
+        {
+          "source_path": "skills/networkx/references/graph-basics.md",
+          "installed_path": ".agents/skills/ctf-graph-analysis/references/graph-basics.md",
+          "selection": "Graph types, nodes, edges and structure"
+        },
+        {
+          "source_path": "skills/networkx/references/algorithms.md",
+          "installed_path": ".agents/skills/ctf-graph-analysis/references/algorithms.md",
+          "selection": "Selected puzzle-relevant algorithms; corrected max-cardinality matching"
+        },
+        {
+          "source_path": "skills/networkx/references/io.md",
+          "installed_path": ".agents/skills/ctf-graph-analysis/references/io.md",
+          "selection": "JSON and CSV only; no pickle or database access"
+        }
+      ],
+      "changes": [
+        "Selected graph-puzzle sections; omitted social-network scoring, plotting and database access",
+        "Corrected maximum-cardinality matching invocation",
+        "Kept JSON edge-key version note; input identity and resource bounds added"
+      ],
+      "tool_requirements": "NetworkX는 프로젝트 knowledge 의존성으로 설치한다. pandas·그래프 시각화 백엔드는 별도 확인이 필요하다."
+    },
+    {
+      "name": "ctf-ml-evaluation",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "commit": "330c8e764435a731eff571e3efdda70b363d0792",
+      "license": "MIT",
+      "license_path": "LICENSE.md",
+      "author": "K-Dense Inc. and contributors",
+      "sources": [
+        {
+          "source_path": "skills/scikit-learn/references/model_evaluation.md",
+          "installed_path": ".agents/skills/ctf-ml-evaluation/references/evaluation.md",
+          "selection": "Train-test split; cross-validation; classification metrics"
+        },
+        {
+          "source_path": "skills/scikit-learn/references/preprocessing.md",
+          "installed_path": ".agents/skills/ctf-ml-evaluation/references/preprocessing.md",
+          "selection": "Scaling and missing-value imputation; softened overbroad requirements"
+        },
+        {
+          "source_path": "skills/scikit-learn/references/pipelines_and_composition.md",
+          "installed_path": ".agents/skills/ctf-ml-evaluation/references/pipelines.md",
+          "selection": "Pipeline basics and column transformer; corrected leakage guarantee"
+        }
+      ],
+      "changes": [
+        "Selected evaluation/preprocessing sections; omitted model persistence and automatic training scripts",
+        "Corrected ColumnTransformer-only leakage claim and overly broad scaling requirements",
+        "Added group/time, label order and training-only interpretation"
+      ],
+      "tool_requirements": "scikit-learn·NumPy·SciPy는 knowledge 의존성으로 설치한다. 플롯용 matplotlib·pandas 예제는 해당 패키지를 별도 확인한다."
+    },
+    {
+      "name": "ctf-property-checks",
+      "repo": "trailofbits/skills",
+      "commit": "027bc47a69a276c340717bafdc3708263094b9a4",
+      "license": "CC-BY-SA-4.0",
+      "license_path": "LICENSE",
+      "author": "Trail of Bits and contributors",
+      "sources": [
+        {
+          "source_path": "plugins/property-based-testing/skills/property-based-testing/SKILL.md",
+          "installed_path": ".agents/skills/ctf-property-checks/references/properties.md",
+          "selection": "Body of property-based-testing SKILL; local reference links adjusted"
+        },
+        {
+          "source_path": "plugins/property-based-testing/skills/property-based-testing/references/generating.md",
+          "installed_path": ".agents/skills/ctf-property-checks/references/generating.md",
+          "selection": "Reference body"
+        },
+        {
+          "source_path": "plugins/property-based-testing/skills/property-based-testing/references/refactoring.md",
+          "installed_path": ".agents/skills/ctf-property-checks/references/refactoring.md",
+          "selection": "Reference body"
+        },
+        {
+          "source_path": "plugins/property-based-testing/skills/property-based-testing/references/reviewing.md",
+          "installed_path": ".agents/skills/ctf-property-checks/references/reviewing.md",
+          "selection": "Reference body"
+        },
+        {
+          "source_path": "plugins/property-based-testing/skills/property-based-testing/references/interpreting-failures.md",
+          "installed_path": ".agents/skills/ctf-property-checks/references/interpreting-failures.md",
+          "selection": "Reference body"
+        },
+        {
+          "source_path": "plugins/property-based-testing/skills/property-based-testing/references/libraries.md",
+          "installed_path": ".agents/skills/ctf-property-checks/references/libraries.md",
+          "selection": "Language library table only; EVM fuzzing section omitted"
+        }
+      ],
+      "changes": [
+        "Adapted to authored local transforms and mathematical routines",
+        "Removed host-only metadata and smart-contract execution section",
+        "Corrected implication that all-filtered Hypothesis runs pass; preserved minimal-counterexample guidance",
+        "Corrected discarded-input errors consistently across all copied references; removed the omitted EVM-library routing label"
+      ],
+      "tool_requirements": "Hypothesis는 knowledge 의존성으로 설치한다. 외부 바이너리 fuzzing이나 원격 호출은 포함하지 않는다."
+    }
+  ],
+  "excluded": [
+    {
+      "repo": "G36maid/ctf-arsenal",
+      "reason": "No clear repository-level skill license found; not copied"
+    },
+    {
+      "repo": "ctf-wiki/ctf-wiki",
+      "reason": "CC-BY-NC-SA-4.0; retained as research reference, not copied into reusable pack"
+    },
+    {
+      "repo": "ljagiello/ctf-skills",
+      "reason": "Full collection includes operational exploitation workflows; not installed"
+    },
+    {
+      "repo": "trailofbits/skills",
+      "component": "dimensional-analysis and burpsuite-project-parser",
+      "reason": "Broader workflows or external runtime dependencies; not installed in this local knowledge expansion"
+    }
+  ]
+}

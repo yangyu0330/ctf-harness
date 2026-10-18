@@ -1,0 +1,13 @@
+Adapted from NUSGreyhats/ctf-agent-workstation by NUS Greyhats and contributors.
+Pinned commit: 129a7902b0241c20469f21ea544b6973d995556b
+Source: https://github.com/NUSGreyhats/ctf-agent-workstation/tree/129a7902b0241c20469f21ea544b6973d995556b
+License for this adapted component: GPL-3.0; see LICENSE.
+Adaptation date: 2026-09-15. Local adapter text and selected references are modified.
+Changes:
+- Omitted password cracking, recursive extraction and macro emulation
+- Omitted unbounded PNG-height search and invalid compressed-filesize inference
+- Corrected overstrict magic/trailer language; preserved static selected recipes
+Selected source material:
+- skills/forensics/file-repair-and-stego/SKILL.md: Magic bytes; zsteg; audio spectrogram; static Office/OLE and PDF sections
+This component's license does not replace licenses of other workspace files.
+Final text review (2026-09-15): Corrected the upstream PDFiD executable name from pdf-id.py to pdfid.py.

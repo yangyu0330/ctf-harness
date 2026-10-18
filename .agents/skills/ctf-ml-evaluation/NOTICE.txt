@@ -1,0 +1,14 @@
+Adapted from K-Dense-AI/scientific-agent-skills by K-Dense Inc. and contributors.
+Pinned commit: 330c8e764435a731eff571e3efdda70b363d0792
+Source: https://github.com/K-Dense-AI/scientific-agent-skills/tree/330c8e764435a731eff571e3efdda70b363d0792
+License for this adapted component: MIT; see LICENSE.
+Adaptation date: 2026-09-15. Local adapter text and selected references are modified.
+Changes:
+- Selected evaluation/preprocessing sections; omitted model persistence and automatic training scripts
+- Corrected ColumnTransformer-only leakage claim and overly broad scaling requirements
+- Added group/time, label order and training-only interpretation
+Selected source material:
+- skills/scikit-learn/references/model_evaluation.md: Train-test split; cross-validation; classification metrics
+- skills/scikit-learn/references/preprocessing.md: Scaling and missing-value imputation; softened overbroad requirements
+- skills/scikit-learn/references/pipelines_and_composition.md: Pipeline basics and column transformer; corrected leakage guarantee
+This component's license does not replace licenses of other workspace files.

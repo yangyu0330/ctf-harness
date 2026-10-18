@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/trailofbits/skills",
+  "commit": "ce9ae2e2dc2de7ea05f4a8a6e636ccf576f83c79",
+  "component": "dwarf-expert",
+  "license": "CC-BY-SA-4.0",
+  "upstream_sha256": "c4623d2d9c5a31c7722a293a96038817631e7d511f256613b4cbfa417c24466a",
+  "installed_sha256": "e4ad01aa4935777739be46e61251f7893e6eb2dc650b5547421a986a48bb3575",
+  "license_sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297",
+  "status": "INSTALLED_ADAPTED",
+  "installed_path": ".agents\\skills\\ctf-dwarf-context"
+}

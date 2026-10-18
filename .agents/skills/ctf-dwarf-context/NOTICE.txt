@@ -1,0 +1,4 @@
+Adapted from Trail of Bits skills, dwarf-expert.
+Source: https://github.com/trailofbits/skills/tree/ce9ae2e2dc2de7ea05f4a8a6e636ccf576f83c79/plugins/dwarf-expert
+License: CC BY-SA 4.0; see LICENSE.
+Modifications: renamed to ctf-dwarf-context; removed host-specific effort and allowed-tools metadata. Analysis text unchanged.

@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+cases/
+runs/
+*.tmp
+.hypothesis/
+tools/
+
+# Local verification reports contain machine paths and refer to untracked runs.
+setup-status.json
+knowledge-status.json
+github-knowledge-status.json
+portable-tools-status.json
+toolchain-status.json

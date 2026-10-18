@@ -1,0 +1,428 @@
+{
+  "schema_version": 1,
+  "sealed_at": "2026-09-15T06:19:19.577346+00:00",
+  "components": [
+    {
+      "name": "ctf-file-formats",
+      "repo": "NUSGreyhats/ctf-agent-workstation",
+      "commit": "129a7902b0241c20469f21ea544b6973d995556b",
+      "license": "GPL-3.0",
+      "license_path": "LICENSE",
+      "author": "NUS Greyhats and contributors",
+      "sources": [
+        {
+          "source_path": "skills/forensics/file-repair-and-stego/SKILL.md",
+          "installed_path": ".agents/skills/ctf-file-formats/references/formats.md",
+          "selection": "Magic bytes; zsteg; audio spectrogram; static Office/OLE and PDF sections",
+          "upstream_sha256": "960ff9dee78e861d471bb2fa7346188c7c725b24ed05166588da2e84e00f7e2d",
+          "installed_sha256": "2b4acfaa22f8569a976c19b2b20741480902f28dbf39d0781fba035519efc1ca"
+        }
+      ],
+      "changes": [
+        "Omitted password cracking, recursive extraction and macro emulation",
+        "Omitted unbounded PNG-height search and invalid compressed-filesize inference",
+        "Corrected overstrict magic/trailer language; preserved static selected recipes",
+        "Corrected the upstream PDFiD executable name from pdf-id.py to pdfid.py"
+      ],
+      "tool_requirements": "zsteg·SoX·oletools·pdf-parser 등의 지침을 포함한다. 이 확장에서 해당 실행 파일은 설치하지 않는다.",
+      "file_sha256": {
+        ".agents/skills/ctf-file-formats/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        ".agents/skills/ctf-file-formats/NOTICE.txt": "ca3442814671ae3026ab9a6ad05d9f5240870acc12a7653546a0f5fb2ff2b2ca",
+        ".agents/skills/ctf-file-formats/references/formats.md": "2b4acfaa22f8569a976c19b2b20741480902f28dbf39d0781fba035519efc1ca",
+        ".agents/skills/ctf-file-formats/SKILL.md": "1fa88b4872ee9d4ac6aad62d431da9e22a7cd3956114d04e6325a2fcf21efd57"
+      },
+      "status": "INSTALLED_ADAPTED_SELECTED_TEXT"
+    },
+    {
+      "name": "ctf-pcap-context",
+      "repo": "NUSGreyhats/ctf-agent-workstation",
+      "commit": "129a7902b0241c20469f21ea544b6973d995556b",
+      "license": "GPL-3.0",
+      "license_path": "LICENSE",
+      "author": "NUS Greyhats and contributors",
+      "sources": [
+        {
+          "source_path": "skills/forensics/pcap-extraction/SKILL.md",
+          "installed_path": ".agents/skills/ctf-pcap-context/references/pcap.md",
+          "selection": "Triage; narrowed file-carving section to one protocol",
+          "upstream_sha256": "ae76e15f3234dc539a1759e9f2a6c50c2ce1f99b22abe667dfbe625480278694",
+          "installed_sha256": "d9e0688ed80ab5e348e6ed9cafe8e685d7aca020e05bdc051faf6bff9e65019a"
+        }
+      ],
+      "changes": [
+        "Omitted credential/hash extraction, wireless cracking, key discovery and HID collection",
+        "Removed suppressed errors and blanket export loops",
+        "Replaced incomplete custom reassembly guidance with explicit completeness conditions"
+      ],
+      "tool_requirements": "tshark·capinfos·tcpflow는 실행 파일 가용성 확인이 필요하다. 기존 dpkt MCP 요약은 재조립 기능이 아니다.",
+      "file_sha256": {
+        ".agents/skills/ctf-pcap-context/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        ".agents/skills/ctf-pcap-context/NOTICE.txt": "8bd055826b9508f45f06722aa44d43ee2cf1384f25e4976c6b34bb1fe470aff3",
+        ".agents/skills/ctf-pcap-context/references/pcap.md": "d9e0688ed80ab5e348e6ed9cafe8e685d7aca020e05bdc051faf6bff9e65019a",
+        ".agents/skills/ctf-pcap-context/SKILL.md": "384ca37681927c3aa9acf3c819af4684ad699fefb6b19898415f33b9005125ea"
+      },
+      "status": "INSTALLED_ADAPTED_SELECTED_TEXT"
+    },
+    {
+      "name": "ctf-disk-context",
+      "repo": "NUSGreyhats/ctf-agent-workstation",
+      "commit": "129a7902b0241c20469f21ea544b6973d995556b",
+      "license": "GPL-3.0",
+      "license_path": "LICENSE",
+      "author": "NUS Greyhats and contributors",
+      "sources": [
+        {
+          "source_path": "skills/forensics/tsk-disk-recovery/SKILL.md",
+          "installed_path": ".agents/skills/ctf-disk-context/references/disk.md",
+          "selection": "Recovering files; timeline reconstruction without date-range example",
+          "upstream_sha256": "80543d30499ccc4dbd69ab9eb15b0f879307635cd15f91720889b309c1e5d712",
+          "installed_sha256": "b0c8657eaf6e005815495196c8ba32b609b0932d7a9a663b6e26a5508feffbfd"
+        }
+      ],
+      "changes": [
+        "Omitted automatic mount/unmount, bulk private-data extraction and unconditional offset-zero fallback",
+        "Corrected sector-byte-block conversion and deleted-entry selection",
+        "Created extraction parent; omitted ambiguous date-range syntax"
+      ],
+      "tool_requirements": "TSK 도구가 필요하다. 이 확장은 디스크 이미지를 마운트하거나 TSK를 설치하지 않는다.",
+      "file_sha256": {
+        ".agents/skills/ctf-disk-context/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        ".agents/skills/ctf-disk-context/NOTICE.txt": "a5fef8d21e4716649d13b154f91c2b15491764bbe373eaae1aec1c825bf89180",
+        ".agents/skills/ctf-disk-context/references/disk.md": "b0c8657eaf6e005815495196c8ba32b609b0932d7a9a663b6e26a5508feffbfd",
+        ".agents/skills/ctf-disk-context/SKILL.md": "bd4544ad889efd035c9e5be92cc01a0a6bffefd3d33f0235b84947c82ca5a79c"
+      },
+      "status": "INSTALLED_ADAPTED_SELECTED_TEXT"
+    },
+    {
+      "name": "ctf-memory-context",
+      "repo": "NUSGreyhats/ctf-agent-workstation",
+      "commit": "129a7902b0241c20469f21ea544b6973d995556b",
+      "license": "GPL-3.0",
+      "license_path": "LICENSE",
+      "author": "NUS Greyhats and contributors",
+      "sources": [
+        {
+          "source_path": "skills/forensics/volatility3-memdump/SKILL.md",
+          "installed_path": ".agents/skills/ctf-memory-context/references/memory.md",
+          "selection": "Metadata rows from plugin table; adapted symbol-matching note",
+          "upstream_sha256": "70350d8be546af2a1c6f56e57974b0c79163a8e71fb98f242003587e506f5a72",
+          "installed_sha256": "0efd9f95af67b7a43177cbc4911c4c0afe1af61d46306b87b9c8d866ff351b3b"
+        }
+      ],
+      "changes": [
+        "Omitted credential/clipboard/history extraction, process-content dumping and unpinned installers",
+        "Restricted table to metadata; replaced host-kernel naming with captured-build identity",
+        "Corrected psscan-only equals hidden-process inference"
+      ],
+      "tool_requirements": "Volatility 3 실행 환경·심볼은 이 확장에서 설치하지 않는다. 표는 명령 가용성 확인을 대체하지 않는다.",
+      "file_sha256": {
+        ".agents/skills/ctf-memory-context/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        ".agents/skills/ctf-memory-context/NOTICE.txt": "f1817d97c9f624c7ea19f105bbc37eff9fa531d50506bf2c162ecb967d958f09",
+        ".agents/skills/ctf-memory-context/references/memory.md": "0efd9f95af67b7a43177cbc4911c4c0afe1af61d46306b87b9c8d866ff351b3b",
+        ".agents/skills/ctf-memory-context/SKILL.md": "2e256f1a2ad23ef4e6c6668b786203ac02c0913640ba183a17457e150b34b56c"
+      },
+      "status": "INSTALLED_ADAPTED_SELECTED_TEXT"
+    },
+    {
+      "name": "ctf-apk-context",
+      "repo": "NUSGreyhats/ctf-agent-workstation",
+      "commit": "129a7902b0241c20469f21ea544b6973d995556b",
+      "license": "GPL-3.0",
+      "license_path": "LICENSE",
+      "author": "NUS Greyhats and contributors",
+      "sources": [
+        {
+          "source_path": "skills/tools/apk-analysis/SKILL.md",
+          "installed_path": ".agents/skills/ctf-apk-context/references/apk.md",
+          "selection": "Static apktool/jadx/native sections, corrected JNI and paths",
+          "upstream_sha256": "62917fd8a9ce5984526709221acf11e68aa729f59aca59ef09aef4dbd0383f3c",
+          "installed_sha256": "b7fcb8fdb178db3435c7d560d9de54fb0e223065e67dc678176b70f3e6d819f1"
+        }
+      ],
+      "changes": [
+        "Omitted runtime hooking, app execution and repackaging",
+        "Replaced Claude absolute paths and removed force-overwrite flag",
+        "Corrected JNI export guarantee, native-library heuristic and first-library selection"
+      ],
+      "tool_requirements": "apktool·jadx·readelf 또는 디컴파일러의 실제 설치 상태를 먼저 확인한다.",
+      "file_sha256": {
+        ".agents/skills/ctf-apk-context/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        ".agents/skills/ctf-apk-context/NOTICE.txt": "adfb16bd38a61bf1e7c131f714562602998b5611c80e431c830d714c95122f04",
+        ".agents/skills/ctf-apk-context/references/apk.md": "b7fcb8fdb178db3435c7d560d9de54fb0e223065e67dc678176b70f3e6d819f1",
+        ".agents/skills/ctf-apk-context/SKILL.md": "3c6acd87b5281381bb6a5fbb1f748e9ab7ef2a89fc40df178c0ddfd10d32c43a"
+      },
+      "status": "INSTALLED_ADAPTED_SELECTED_TEXT"
+    },
+    {
+      "name": "ctf-symbolic-math",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "commit": "330c8e764435a731eff571e3efdda70b363d0792",
+      "license": "MIT",
+      "license_path": "LICENSE.md",
+      "author": "K-Dense Inc. and contributors",
+      "sources": [
+        {
+          "source_path": "skills/sympy/references/core-capabilities.md",
+          "installed_path": ".agents/skills/ctf-symbolic-math/references/algebra.md",
+          "selection": "Symbols and basic operations; equation solving",
+          "upstream_sha256": "9d7b7393e814ef833fdcbb6e63a8a6621f08c123afe39d43c2bd2e131c7782d9",
+          "installed_sha256": "050f75ae85722ffed226fa7a1b7401af01d4b8581348a13c9add66618f760ea1"
+        },
+        {
+          "source_path": "skills/sympy/references/matrices-linear-algebra.md",
+          "installed_path": ".agents/skills/ctf-symbolic-math/references/matrices.md",
+          "selection": "Basic operations; advanced linear algebra; eigenvalues; solving linear systems with corrected API usage",
+          "upstream_sha256": "f22d091d2a38957e0e820e859e172b2d535cc1eef4f98d32d4af02962bd9a73c",
+          "installed_sha256": "1cc098d28cf500137233302463881e3668b7405b30e790ab9c56166635b58cd2"
+        },
+        {
+          "source_path": "skills/sympy/references/advanced-topics.md",
+          "installed_path": ".agents/skills/ctf-symbolic-math/references/discrete.md",
+          "selection": "Number theory; combinatorics; polynomials",
+          "upstream_sha256": "212b3d0c3b67a45160135a4ff8d9ae89e0064cf1c68adf408a6c2af5c0d82bb9",
+          "installed_sha256": "9cccfb27279d607047424b0ec93491f7f665550cf161c50e212ef7b243ba0e1d"
+        }
+      ],
+      "changes": [
+        "Selected mathematical sections; omitted physics, code generation and unrelated tutorials",
+        "Corrected nonexistent invertibility API and underdetermined-system solve example",
+        "Added domain, exactness and untrusted-expression constraints"
+      ],
+      "tool_requirements": "기존 SymPy를 사용한다. SageMath나 임의 암호 공격 엔진을 설치한 것은 아니다.",
+      "file_sha256": {
+        ".agents/skills/ctf-symbolic-math/LICENSE": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1",
+        ".agents/skills/ctf-symbolic-math/NOTICE.txt": "df4de3610b8808a6bfe4bca073f3f3ecea30509b0cee5f3c6504849843b43f82",
+        ".agents/skills/ctf-symbolic-math/references/algebra.md": "050f75ae85722ffed226fa7a1b7401af01d4b8581348a13c9add66618f760ea1",
+        ".agents/skills/ctf-symbolic-math/references/discrete.md": "9cccfb27279d607047424b0ec93491f7f665550cf161c50e212ef7b243ba0e1d",
+        ".agents/skills/ctf-symbolic-math/references/matrices.md": "1cc098d28cf500137233302463881e3668b7405b30e790ab9c56166635b58cd2",
+        ".agents/skills/ctf-symbolic-math/SKILL.md": "012e9cd7f1de0dc37b2782fa7fe94b1277b5a06e13d8cbaa7b162c5a57072bd1"
+      },
+      "status": "INSTALLED_ADAPTED_SELECTED_TEXT"
+    },
+    {
+      "name": "ctf-graph-analysis",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "commit": "330c8e764435a731eff571e3efdda70b363d0792",
+      "license": "MIT",
+      "license_path": "LICENSE.md",
+      "author": "K-Dense Inc. and contributors",
+      "sources": [
+        {
+          "source_path": "skills/networkx/references/graph-basics.md",
+          "installed_path": ".agents/skills/ctf-graph-analysis/references/graph-basics.md",
+          "selection": "Graph types, nodes, edges and structure",
+          "upstream_sha256": "96ddf0a935866125f9d846ab9e2a1b44f336ae4b95744c9473800ba8f9fc8fc5",
+          "installed_sha256": "cc9ea309b67f0a9c0030c1bcbdb3cc763f02cc9e6225732a855c622cbe9f473b"
+        },
+        {
+          "source_path": "skills/networkx/references/algorithms.md",
+          "installed_path": ".agents/skills/ctf-graph-analysis/references/algorithms.md",
+          "selection": "Selected puzzle-relevant algorithms; corrected max-cardinality matching",
+          "upstream_sha256": "44cf621daafcf5dee12e6e71bdae19d3e3c99aff3f59013ba5e1db602557c7e3",
+          "installed_sha256": "8be5c1eb386b995f4b19f910abdd29594d51cd5f1921dc5822f5463dc766526c"
+        },
+        {
+          "source_path": "skills/networkx/references/io.md",
+          "installed_path": ".agents/skills/ctf-graph-analysis/references/io.md",
+          "selection": "JSON and CSV only; no pickle or database access",
+          "upstream_sha256": "9a2ef4134cdffa27082a2fdf6642c3b804bab8a8c20ad78cd72fae97658eeb6d",
+          "installed_sha256": "d55a2d783292e2d298b5d2b8da6f53e82db36e5f08b2a886c7b1015cd1f2afc0"
+        }
+      ],
+      "changes": [
+        "Selected graph-puzzle sections; omitted social-network scoring, plotting and database access",
+        "Corrected maximum-cardinality matching invocation",
+        "Kept JSON edge-key version note; input identity and resource bounds added"
+      ],
+      "tool_requirements": "NetworkX는 프로젝트 knowledge 의존성으로 설치한다. pandas·그래프 시각화 백엔드는 별도 확인이 필요하다.",
+      "file_sha256": {
+        ".agents/skills/ctf-graph-analysis/LICENSE": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1",
+        ".agents/skills/ctf-graph-analysis/NOTICE.txt": "7057a20f7cad9dc2064071b75365f136d3d5cc4ec1df95003f94412ceebeda4c",
+        ".agents/skills/ctf-graph-analysis/references/algorithms.md": "8be5c1eb386b995f4b19f910abdd29594d51cd5f1921dc5822f5463dc766526c",
+        ".agents/skills/ctf-graph-analysis/references/graph-basics.md": "cc9ea309b67f0a9c0030c1bcbdb3cc763f02cc9e6225732a855c622cbe9f473b",
+        ".agents/skills/ctf-graph-analysis/references/io.md": "d55a2d783292e2d298b5d2b8da6f53e82db36e5f08b2a886c7b1015cd1f2afc0",
+        ".agents/skills/ctf-graph-analysis/SKILL.md": "964320e06a9cd297548edc4dfdc3373c12c801645d762597ea02fe35ae863bce"
+      },
+      "status": "INSTALLED_ADAPTED_SELECTED_TEXT"
+    },
+    {
+      "name": "ctf-ml-evaluation",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "commit": "330c8e764435a731eff571e3efdda70b363d0792",
+      "license": "MIT",
+      "license_path": "LICENSE.md",
+      "author": "K-Dense Inc. and contributors",
+      "sources": [
+        {
+          "source_path": "skills/scikit-learn/references/model_evaluation.md",
+          "installed_path": ".agents/skills/ctf-ml-evaluation/references/evaluation.md",
+          "selection": "Train-test split; cross-validation; classification metrics",
+          "upstream_sha256": "95825afc97206a6588c7fd1f9358e2b130bbbbe6ae5f1032923ee7dbaf6c11e5",
+          "installed_sha256": "4f553d0cd0228e624b81b25779bf442fbe2f4b0c8d332108176ad3c3a619d196"
+        },
+        {
+          "source_path": "skills/scikit-learn/references/preprocessing.md",
+          "installed_path": ".agents/skills/ctf-ml-evaluation/references/preprocessing.md",
+          "selection": "Scaling and missing-value imputation; softened overbroad requirements",
+          "upstream_sha256": "e510e9f984e29162f950500edca082fe8d647c7bdb4ac066c295eb5eead8a2e1",
+          "installed_sha256": "886b6c9b5ca9c4acabe2a5a48c9fc874502f006ec5d9f9e5726b4649652287f6"
+        },
+        {
+          "source_path": "skills/scikit-learn/references/pipelines_and_composition.md",
+          "installed_path": ".agents/skills/ctf-ml-evaluation/references/pipelines.md",
+          "selection": "Pipeline basics and column transformer; corrected leakage guarantee",
+          "upstream_sha256": "c856b5b21e03b1cf5e4094211a831b69f1ff1d8ecd7b0174ca3a28674aec0033",
+          "installed_sha256": "134508cb3e42987dd0f226a2caffe43c2029beecff2386d9fd46f8cf3eba224e"
+        }
+      ],
+      "changes": [
+        "Selected evaluation/preprocessing sections; omitted model persistence and automatic training scripts",
+        "Corrected ColumnTransformer-only leakage claim and overly broad scaling requirements",
+        "Added group/time, label order and training-only interpretation"
+      ],
+      "tool_requirements": "scikit-learn·NumPy·SciPy는 knowledge 의존성으로 설치한다. 플롯용 matplotlib·pandas 예제는 해당 패키지를 별도 확인한다.",
+      "file_sha256": {
+        ".agents/skills/ctf-ml-evaluation/LICENSE": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1",
+        ".agents/skills/ctf-ml-evaluation/NOTICE.txt": "319a497de628bfcbe27e768dae09d59fc9599d9252bcacb8ef6323d731115756",
+        ".agents/skills/ctf-ml-evaluation/references/evaluation.md": "4f553d0cd0228e624b81b25779bf442fbe2f4b0c8d332108176ad3c3a619d196",
+        ".agents/skills/ctf-ml-evaluation/references/pipelines.md": "134508cb3e42987dd0f226a2caffe43c2029beecff2386d9fd46f8cf3eba224e",
+        ".agents/skills/ctf-ml-evaluation/references/preprocessing.md": "886b6c9b5ca9c4acabe2a5a48c9fc874502f006ec5d9f9e5726b4649652287f6",
+        ".agents/skills/ctf-ml-evaluation/SKILL.md": "c4e0323a7dff49a31e8ac52c18a88a33a5b904e037ff284c1c33265b2b3f812f"
+      },
+      "status": "INSTALLED_ADAPTED_SELECTED_TEXT"
+    },
+    {
+      "name": "ctf-property-checks",
+      "repo": "trailofbits/skills",
+      "commit": "027bc47a69a276c340717bafdc3708263094b9a4",
+      "license": "CC-BY-SA-4.0",
+      "license_path": "LICENSE",
+      "author": "Trail of Bits and contributors",
+      "sources": [
+        {
+          "source_path": "plugins/property-based-testing/skills/property-based-testing/SKILL.md",
+          "installed_path": ".agents/skills/ctf-property-checks/references/properties.md",
+          "selection": "Body of property-based-testing SKILL; local reference links adjusted",
+          "upstream_sha256": "9448cacb65c6237a7c22dc59602667177ecae405524079ae9ff92240590b995a",
+          "installed_sha256": "e62e9e3223083836700903e231df6fb7af6558ce8838f86a10823062d0f4fb7b"
+        },
+        {
+          "source_path": "plugins/property-based-testing/skills/property-based-testing/references/generating.md",
+          "installed_path": ".agents/skills/ctf-property-checks/references/generating.md",
+          "selection": "Reference body",
+          "upstream_sha256": "c0e72dfc89babe3c32de718b81b94044362c85e776d7475e950dfeaab78bb58e",
+          "installed_sha256": "c298eab608039e78356b6a1b248eba93fc231a8522b3d0d36198655d6700da9c"
+        },
+        {
+          "source_path": "plugins/property-based-testing/skills/property-based-testing/references/refactoring.md",
+          "installed_path": ".agents/skills/ctf-property-checks/references/refactoring.md",
+          "selection": "Reference body",
+          "upstream_sha256": "6eb5c206f575704791f089608bb06e41d6eed91b9d3c7fb27912f969aed07a18",
+          "installed_sha256": "852b72c371b90dc7ac45a998c97bf2cbd41d406482af455f1b3fb2160dc80942"
+        },
+        {
+          "source_path": "plugins/property-based-testing/skills/property-based-testing/references/reviewing.md",
+          "installed_path": ".agents/skills/ctf-property-checks/references/reviewing.md",
+          "selection": "Reference body",
+          "upstream_sha256": "110b08118a1e7b1a2566def6e9d2a0bf43fc2deefce857d2ce3b4382b07bc774",
+          "installed_sha256": "313e2ac889d0d18e469f02ecf7ab018a42185b47be012f0428545a8f7bf9e1d2"
+        },
+        {
+          "source_path": "plugins/property-based-testing/skills/property-based-testing/references/interpreting-failures.md",
+          "installed_path": ".agents/skills/ctf-property-checks/references/interpreting-failures.md",
+          "selection": "Reference body",
+          "upstream_sha256": "dbae7db8773712ba03268a3d56ea5aa6720af0650a5189580bfd88aa2edc3f9a",
+          "installed_sha256": "a511813da3b347b9ab10b4d275b02b6a7e3b400ca40eb6cfde8af3699eebd4b2"
+        },
+        {
+          "source_path": "plugins/property-based-testing/skills/property-based-testing/references/libraries.md",
+          "installed_path": ".agents/skills/ctf-property-checks/references/libraries.md",
+          "selection": "Language library table only; EVM fuzzing section omitted",
+          "upstream_sha256": "f7218acf8e668130ef3048983472579d04e12030c5401926f666363e5f69c686",
+          "installed_sha256": "f3303b27b963619b7fd6527a6b2034c5205dc07c2ef426434032efea9b8616d8"
+        }
+      ],
+      "changes": [
+        "Adapted to authored local transforms and mathematical routines",
+        "Removed host-only metadata and smart-contract execution section",
+        "Corrected implication that all-filtered Hypothesis runs pass; preserved minimal-counterexample guidance",
+        "Corrected discarded-input errors consistently across all copied references; removed the omitted EVM-library routing label"
+      ],
+      "tool_requirements": "Hypothesis는 knowledge 의존성으로 설치한다. 외부 바이너리 fuzzing이나 원격 호출은 포함하지 않는다.",
+      "file_sha256": {
+        ".agents/skills/ctf-property-checks/LICENSE": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297",
+        ".agents/skills/ctf-property-checks/NOTICE.txt": "0ace9d8e9982f2fa6185e9c30bd04f84eaef8ccfaedb6f686d16ed3d002db862",
+        ".agents/skills/ctf-property-checks/references/generating.md": "c298eab608039e78356b6a1b248eba93fc231a8522b3d0d36198655d6700da9c",
+        ".agents/skills/ctf-property-checks/references/interpreting-failures.md": "a511813da3b347b9ab10b4d275b02b6a7e3b400ca40eb6cfde8af3699eebd4b2",
+        ".agents/skills/ctf-property-checks/references/libraries.md": "f3303b27b963619b7fd6527a6b2034c5205dc07c2ef426434032efea9b8616d8",
+        ".agents/skills/ctf-property-checks/references/properties.md": "e62e9e3223083836700903e231df6fb7af6558ce8838f86a10823062d0f4fb7b",
+        ".agents/skills/ctf-property-checks/references/refactoring.md": "852b72c371b90dc7ac45a998c97bf2cbd41d406482af455f1b3fb2160dc80942",
+        ".agents/skills/ctf-property-checks/references/reviewing.md": "313e2ac889d0d18e469f02ecf7ab018a42185b47be012f0428545a8f7bf9e1d2",
+        ".agents/skills/ctf-property-checks/SKILL.md": "816934f635fe39fa1f9ad30df1af29600819184b381bf45e73a2474ddd061f8c"
+      },
+      "status": "INSTALLED_ADAPTED_SELECTED_TEXT"
+    }
+  ],
+  "selection_sha256": "0f515294497c9fc8886811c80e9ab89887c9e69bcc367f2bbf700f5e71b9677b",
+  "not_installed": [
+    {
+      "repo": "G36maid/ctf-arsenal",
+      "reason": "No clear repository-level skill license found; not copied"
+    },
+    {
+      "repo": "ctf-wiki/ctf-wiki",
+      "reason": "CC-BY-NC-SA-4.0; retained as research reference, not copied into reusable pack"
+    },
+    {
+      "repo": "ljagiello/ctf-skills",
+      "reason": "Full collection includes operational exploitation workflows; not installed"
+    },
+    {
+      "repo": "trailofbits/skills",
+      "component": "dimensional-analysis and burpsuite-project-parser",
+      "reason": "Broader workflows or external runtime dependencies; not installed in this local knowledge expansion"
+    }
+  ],
+  "scope": "Selected local analysis knowledge; not upstream attack engines or full plugin installs",
+  "review_amendments": [
+    {
+      "reviewed_at": "2026-09-15T06:24:34.037247+00:00",
+      "previous_lock_sha256": "9c715c172948a60729b62995a13b8741e95724d1e0a849a755783e2c8bf882c2",
+      "file_changes": {
+        ".agents/skills/ctf-file-formats/references/formats.md": {
+          "before": "c34d6a0fe813a42718965e2e4607199e65465261d00e87bae951a1628ac2d3f4",
+          "after": "2b4acfaa22f8569a976c19b2b20741480902f28dbf39d0781fba035519efc1ca"
+        },
+        ".agents/skills/ctf-file-formats/NOTICE.txt": {
+          "before": "a5eabdb027cbf17b987f234a3867daf2e2801f6f7a998aadb0eabe29cca27a5e",
+          "after": "ca3442814671ae3026ab9a6ad05d9f5240870acc12a7653546a0f5fb2ff2b2ca"
+        },
+        ".agents/skills/ctf-property-checks/references/properties.md": {
+          "before": "57d1c963436c2a08db9829af4303dc59f53a6cae46facec3f0b06c4f0f948b37",
+          "after": "e62e9e3223083836700903e231df6fb7af6558ce8838f86a10823062d0f4fb7b"
+        },
+        ".agents/skills/ctf-property-checks/references/generating.md": {
+          "before": "ac9d3a8f8b506b4e3fb6dca6a2887353407ab09b8ace3c343be927e8cc43498e",
+          "after": "c298eab608039e78356b6a1b248eba93fc231a8522b3d0d36198655d6700da9c"
+        },
+        ".agents/skills/ctf-property-checks/references/reviewing.md": {
+          "before": "190de58ba30d4e1c162465cd2668cf594890864a1cfa644318bcbaa72fe7b546",
+          "after": "313e2ac889d0d18e469f02ecf7ab018a42185b47be012f0428545a8f7bf9e1d2"
+        },
+        ".agents/skills/ctf-property-checks/NOTICE.txt": {
+          "before": "1745118329076c6984ddc8e183d2f180fa299c3d9dedc35a8ef5621dc51341a3",
+          "after": "0ace9d8e9982f2fa6185e9c30bd04f84eaef8ccfaedb6f686d16ed3d002db862"
+        }
+      },
+      "reasons": {
+        "ctf-file-formats": "Corrected the upstream PDFiD executable name from pdf-id.py to pdfid.py",
+        "ctf-property-checks": "Corrected discarded-input errors consistently across all copied references; removed the omitted EVM-library routing label"
+      },
+      "verification_basis": [
+        "Authored Hypothesis all-discarded-input test",
+        "https://github.com/DidierStevens/DidierStevensSuite/blob/master/pdfid.py"
+      ],
+      "previous_lock_file": "runs/github-knowledge-lock-before-review-6bfd66748127.json"
+    }
+  ]
+}

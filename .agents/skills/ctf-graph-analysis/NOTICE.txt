@@ -1,0 +1,14 @@
+Adapted from K-Dense-AI/scientific-agent-skills by K-Dense Inc. and contributors.
+Pinned commit: 330c8e764435a731eff571e3efdda70b363d0792
+Source: https://github.com/K-Dense-AI/scientific-agent-skills/tree/330c8e764435a731eff571e3efdda70b363d0792
+License for this adapted component: MIT; see LICENSE.
+Adaptation date: 2026-09-15. Local adapter text and selected references are modified.
+Changes:
+- Selected graph-puzzle sections; omitted social-network scoring, plotting and database access
+- Corrected maximum-cardinality matching invocation
+- Kept JSON edge-key version note; input identity and resource bounds added
+Selected source material:
+- skills/networkx/references/graph-basics.md: Graph types, nodes, edges and structure
+- skills/networkx/references/algorithms.md: Selected puzzle-relevant algorithms; corrected max-cardinality matching
+- skills/networkx/references/io.md: JSON and CSV only; no pickle or database access
+This component's license does not replace licenses of other workspace files.

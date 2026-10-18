@@ -1,0 +1,18 @@
+Adapted from trailofbits/skills by Trail of Bits and contributors.
+Pinned commit: 027bc47a69a276c340717bafdc3708263094b9a4
+Source: https://github.com/trailofbits/skills/tree/027bc47a69a276c340717bafdc3708263094b9a4
+License for this adapted component: CC-BY-SA-4.0; see LICENSE.
+Adaptation date: 2026-09-15. Local adapter text and selected references are modified.
+Changes:
+- Adapted to authored local transforms and mathematical routines
+- Removed host-only metadata and smart-contract execution section
+- Corrected implication that all-filtered Hypothesis runs pass; preserved minimal-counterexample guidance
+Selected source material:
+- plugins/property-based-testing/skills/property-based-testing/SKILL.md: Body of property-based-testing SKILL; local reference links adjusted
+- plugins/property-based-testing/skills/property-based-testing/references/generating.md: Reference body
+- plugins/property-based-testing/skills/property-based-testing/references/refactoring.md: Reference body
+- plugins/property-based-testing/skills/property-based-testing/references/reviewing.md: Reference body
+- plugins/property-based-testing/skills/property-based-testing/references/interpreting-failures.md: Reference body
+- plugins/property-based-testing/skills/property-based-testing/references/libraries.md: Language library table only; EVM fuzzing section omitted
+This component's license does not replace licenses of other workspace files.
+Final text review (2026-09-15): Corrected discarded-input errors consistently across all copied references; removed the omitted EVM-library routing label.
