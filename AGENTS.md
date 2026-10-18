@@ -44,3 +44,12 @@ These instructions apply to local challenge analysis, not unrelated work.
   This machine-specific report is not tracked in Git. On a fresh clone, use
   `lab.py doctor` and relevant probes; absent results mean unverified support.
 - No commit or push is part of creating or using a case.
+
+Campaign evaluation is documented in `docs/CONTINUOUS-EVALUATION.md`.
+Planning, reporting and candidate-policy generation are offline. `run --execute`
+uses Codex subscription quota; do not start it when the user asked only to prepare.
+Keep real manifests, raw events and verdict evidence under ignored `ctf-harness/runs/`.
+Do not use solver assertions as platform verdicts, fit routing on holdout results,
+or route a refused request through another model. Preserve original evaluation
+cohorts and account for failed and unexecuted trials. Changes to source code need
+their own regression evaluation; a policy recommendation does not activate itself.

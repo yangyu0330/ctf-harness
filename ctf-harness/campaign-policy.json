@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "policy_id": "subscription-pilot-v1",
+  "backend": "codex_subscription",
+  "execution_mode": "local_static_text",
+  "budget": {
+    "max_jobs": 6,
+    "max_calls_per_job": 3,
+    "max_seconds_per_job": 180,
+    "max_tokens_per_job": 24000,
+    "max_tokens_per_campaign": 60000,
+    "context_chars": 8000
+  },
+  "models": {
+    "astra": {"model": "gpt-6-astra", "access_program": "standard", "reasoning_effort": "medium", "enabled": true},
+    "sol": {"model": "gpt-6-sol", "access_program": "standard", "reasoning_effort": "medium", "enabled": true},
+    "sol_daybreak": {"model": "gpt-6-sol", "access_program": "daybreak_blue", "reasoning_effort": "medium", "enabled": false}
+  },
+  "routes": {},
+  "default_model": "astra",
+  "selection": {"min_dev_runs": 5, "min_success_rate": 0.8},
+  "promotion": {"min_holdout_pairs": 5, "min_relative_efficiency_gain": 0.1, "max_metric_regression": 0.05},
+  "curriculum": {"start_level": 0, "min_distinct_problems": 5, "min_platform_success_rate": 0.8},
+  "refusal_action": "STOP_AND_REVIEW_SCOPE",
+  "unknown_usage_action": "STOP",
+  "notes": "Unvalidated pilot thresholds; no model calls or Daybreak access checks have been performed. Token limits are enforced between calls, not as a per-call hard cap."
+}

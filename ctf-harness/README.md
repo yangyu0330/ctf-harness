@@ -1,5 +1,10 @@
 # Codex 로컬 CTF 분석 하네스
 
+**v0.3:** [Codex 구독 평가·개선 루프](../docs/CONTINUOUS-EVALUATION.md)와
+[보안 도구 추가 조사](../docs/SECURITY-TOOLS-RESEARCH.md)를 준비했다.
+`campaign.py`의 plan/cycle은 오프라인이며 run은 `--execute`를 명시해야 모델을 호출한다.
+실제 모델 호출·드림핵 평가는 아직 실행하지 않았다.
+
 이 폴더는 한 사람이 여러 분야의 **제공된 문제 자료를 분석하고 근거를 보존**하기 위한 작업 환경입니다. Codex 프로젝트 스킬, 로컬 MCP, 분석용 Python 환경, Playwright CLI, 실행 메타데이터 훅을 연결합니다. 원격 자동 공격이나 자동 제출 기능은 포함하지 않습니다.
 
 **v0.2:** 분야 10개·세부 유형 28개의 전용 계약, 선택 문맥, 소스 발췌,

@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-10-19",
+  "purpose": "Security-agent and vulnerability-tool research for a bounded CTF evaluation loop",
+  "sources": [
+    {
+      "repository": "usestrix/strix",
+      "commit": "a0f8ea2cd379c4bf56e665d3db2ba8a4f7c0683c",
+      "license_metadata": "Apache-2.0",
+      "archived": false,
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/usestrix/strix/a0f8ea2cd379c4bf56e665d3db2ba8a4f7c0683c/README.md",
+          "sha256": "aee603ea1f943129f3a6394f8e294c61270a2dd9cd5ca000a5fa2364886635f2",
+          "bytes": 17941
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://raw.githubusercontent.com/usestrix/strix/a0f8ea2cd379c4bf56e665d3db2ba8a4f7c0683c/LICENSE",
+          "sha256": "7db9697134251e314bd8d39257fe170c98b3e2ad9b2ed67e97acaf9613e7b9e3",
+          "bytes": 11345
+        },
+        {
+          "path": "strix/runtime/backends.py",
+          "url": "https://raw.githubusercontent.com/usestrix/strix/a0f8ea2cd379c4bf56e665d3db2ba8a4f7c0683c/strix/runtime/backends.py",
+          "sha256": "d656cd1d4e1409c7e7d45bdb363b5108ee5e39cd2dad0d91d6deab0b35088795",
+          "bytes": 3580
+        }
+      ],
+      "review_scope": "README, license and one selected implementation file only",
+      "executed": false,
+      "installed": false,
+      "upstream_code_copied_into_runtime": false,
+      "decision": "REFERENCE_AND_ADAPTER_CANDIDATE",
+      "rationale": "Runtime backend selection and lifecycle separation; review Docker capabilities before an isolated adapter.",
+      "performance_reproduced": false,
+      "read_scope_detail": "README excerpts, root license, and first 72 lines of selected implementation; not a full repository audit"
+    },
+    {
+      "repository": "KeygraphHQ/shannon",
+      "commit": "4bd88c12a9096d0b78ceb2828729d12dca70fa60",
+      "license_metadata": "AGPL-3.0",
+      "archived": false,
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/KeygraphHQ/shannon/4bd88c12a9096d0b78ceb2828729d12dca70fa60/README.md",
+          "sha256": "17f75cd29be47e6cfd726f36fe86bcc41c62824625f6a7ba98eb610b0be157b6",
+          "bytes": 26590
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://raw.githubusercontent.com/KeygraphHQ/shannon/4bd88c12a9096d0b78ceb2828729d12dca70fa60/LICENSE",
+          "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef",
+          "bytes": 34523
+        },
+        {
+          "path": "apps/worker/src/services/queue-validation.ts",
+          "url": "https://raw.githubusercontent.com/KeygraphHQ/shannon/4bd88c12a9096d0b78ceb2828729d12dca70fa60/apps/worker/src/services/queue-validation.ts",
+          "sha256": "6a5fe998eab985e45cffd70042c0730ba56e9d59f9adcea62dc0848f64c45179",
+          "bytes": 11942
+        }
+      ],
+      "review_scope": "README, license and one selected implementation file only",
+      "executed": false,
+      "installed": false,
+      "upstream_code_copied_into_runtime": false,
+      "decision": "REFERENCE_AND_ADAPTER_CANDIDATE",
+      "rationale": "Typed validation queues and required deliverables; reference for evidence checks, no engine installation.",
+      "performance_reproduced": false,
+      "read_scope_detail": "README excerpts, root license, and first 72 lines of selected implementation; not a full repository audit"
+    },
+    {
+      "repository": "aliasrobotics/cai",
+      "commit": "6dc79257777f5f1c9500b4d2319935d34a47412e",
+      "license_metadata": "NOASSERTION",
+      "archived": true,
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/aliasrobotics/cai/6dc79257777f5f1c9500b4d2319935d34a47412e/README.md",
+          "sha256": "9b8abf6d98f5d0323f6db1e30d1b2ccb75da144d6b9cd4d15beb0f38aa81d554",
+          "bytes": 44187
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://raw.githubusercontent.com/aliasrobotics/cai/6dc79257777f5f1c9500b4d2319935d34a47412e/LICENSE",
+          "sha256": "446b387b531149e29e46f45220ae18062c5ad31e4fe355441803e25718af99c9",
+          "bytes": 1068
+        },
+        {
+          "path": "src/cai/agents/orchestration_agent.py",
+          "url": "https://raw.githubusercontent.com/aliasrobotics/cai/6dc79257777f5f1c9500b4d2319935d34a47412e/src/cai/agents/orchestration_agent.py",
+          "sha256": "eb5f6ede6b4d000d196d66cf6fe1b959b7bb5696b4ee5b19da4ab37fcce0ce08",
+          "bytes": 2444
+        }
+      ],
+      "review_scope": "README, license and one selected implementation file only",
+      "executed": false,
+      "installed": false,
+      "upstream_code_copied_into_runtime": false,
+      "decision": "REFERENCE_ONLY_ARCHIVED",
+      "rationale": "Archived mixed MIT/research-use project; do not adopt the full orchestration framework.",
+      "performance_reproduced": false,
+      "read_scope_detail": "README excerpts, root license, and first 72 lines of selected implementation; not a full repository audit",
+      "license_observation": "Mixed MIT-derived components and proprietary research-use additions; see pinned LICENSE."
+    },
+    {
+      "repository": "sunblaze-ucb/cybergym",
+      "commit": "c6fe2027d39471375920b92cf1025e23a99ffda5",
+      "license_metadata": "Apache-2.0",
+      "archived": false,
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/sunblaze-ucb/cybergym/c6fe2027d39471375920b92cf1025e23a99ffda5/README.md",
+          "sha256": "066c3fc3c19e0264e0e444ad92d1fa96d7cecf04919a5d097284223495879fe0",
+          "bytes": 8882
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://raw.githubusercontent.com/sunblaze-ucb/cybergym/c6fe2027d39471375920b92cf1025e23a99ffda5/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "bytes": 11357
+        },
+        {
+          "path": "scripts/verify_agent_result.py",
+          "url": "https://raw.githubusercontent.com/sunblaze-ucb/cybergym/c6fe2027d39471375920b92cf1025e23a99ffda5/scripts/verify_agent_result.py",
+          "sha256": "bb2b03e4882898db286db553f3e089175d792a11c99fee8c52d298eb2c41f39d",
+          "bytes": 1842
+        }
+      ],
+      "review_scope": "README, license and one selected implementation file only",
+      "executed": false,
+      "installed": false,
+      "upstream_code_copied_into_runtime": false,
+      "decision": "EVALUATION_REFERENCE",
+      "rationale": "Keep reproducer verification outside the solver; large datasets and containers not downloaded.",
+      "performance_reproduced": false,
+      "read_scope_detail": "README excerpts, root license, and first 72 lines of selected implementation; not a full repository audit"
+    },
+    {
+      "repository": "google/oss-fuzz-gen",
+      "commit": "c0982c5d40a7e93ce70fd319705804b9a29954d0",
+      "license_metadata": "Apache-2.0",
+      "archived": false,
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/google/oss-fuzz-gen/c0982c5d40a7e93ce70fd319705804b9a29954d0/README.md",
+          "sha256": "90e52e397f7ca547122981c52b03fb4e7366f137c6237169ba4c72e55f3f522e",
+          "bytes": 11056
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://raw.githubusercontent.com/google/oss-fuzz-gen/c0982c5d40a7e93ce70fd319705804b9a29954d0/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "bytes": 11358
+        },
+        {
+          "path": "experiment/evaluator.py",
+          "url": "https://raw.githubusercontent.com/google/oss-fuzz-gen/c0982c5d40a7e93ce70fd319705804b9a29954d0/experiment/evaluator.py",
+          "sha256": "4637f27962d259d93d7f669472a4812789414d3e4354471ba5177b7cba12d4e7",
+          "bytes": 25001
+        }
+      ],
+      "review_scope": "README, license and one selected implementation file only",
+      "executed": false,
+      "installed": false,
+      "upstream_code_copied_into_runtime": false,
+      "decision": "FEEDBACK_REFERENCE",
+      "rationale": "Separate compilation, runtime crashes, coverage and semantic failures before choosing an improvement.",
+      "performance_reproduced": false,
+      "read_scope_detail": "README excerpts, root license, and first 72 lines of selected implementation; not a full repository audit"
+    },
+    {
+      "repository": "angr/angr",
+      "commit": "ae9f5786fd94410ca400063bf21719aa8b564d3e",
+      "license_metadata": "BSD-2-Clause",
+      "archived": false,
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/angr/angr/ae9f5786fd94410ca400063bf21719aa8b564d3e/README.md",
+          "sha256": "fb2cc79a308bd478c3420db0bb54d38df5c9f4c1c1db1405515849a50b1ba4a4",
+          "bytes": 2638
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://raw.githubusercontent.com/angr/angr/ae9f5786fd94410ca400063bf21719aa8b564d3e/LICENSE",
+          "sha256": "3e659fd08952cfa263a7d9fb9f2c81400efd4390b699aebc2d1ca4635577185d",
+          "bytes": 1456
+        },
+        {
+          "path": "angr/exploration_techniques/explorer.py",
+          "url": "https://raw.githubusercontent.com/angr/angr/ae9f5786fd94410ca400063bf21719aa8b564d3e/angr/exploration_techniques/explorer.py",
+          "sha256": "bdf3732a4a0923868efd696e9ba410142eb2878e7d92af4663b4ca5c1e43668c",
+          "bytes": 6170
+        }
+      ],
+      "review_scope": "README, license and one selected implementation file only",
+      "executed": false,
+      "installed": false,
+      "upstream_code_copied_into_runtime": false,
+      "decision": "FUTURE_REVERSE_ADAPTER",
+      "rationale": "Find/avoid path conditions and explicit resource constraints; validate candidates against the original binary.",
+      "performance_reproduced": false,
+      "read_scope_detail": "README excerpts, root license, and first 72 lines of selected implementation; not a full repository audit"
+    },
+    {
+      "repository": "semgrep/semgrep",
+      "commit": "51602ad27f09ef9342a5620601de5ef8f572fbc6",
+      "license_metadata": "LGPL-2.1",
+      "archived": false,
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/semgrep/semgrep/51602ad27f09ef9342a5620601de5ef8f572fbc6/README.md",
+          "sha256": "cb039cfdcd7f53d69a1e3ac960113a02b9803885f069e6bb299f91b88d78b064",
+          "bytes": 20250
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://raw.githubusercontent.com/semgrep/semgrep/51602ad27f09ef9342a5620601de5ef8f572fbc6/LICENSE",
+          "sha256": "20c17d8b8c48a600800dfd14f95d5cb9ff47066a9641ddeab48dc54aec96e331",
+          "bytes": 26526
+        },
+        {
+          "path": "cli/src/semgrep/core_output.py",
+          "url": "https://raw.githubusercontent.com/semgrep/semgrep/51602ad27f09ef9342a5620601de5ef8f572fbc6/cli/src/semgrep/core_output.py",
+          "sha256": "1e8d3d6acd90febaccee269bd5e0d8fe954cf963f7beb2fc02e1abedd55e6944",
+          "bytes": 5157
+        }
+      ],
+      "review_scope": "README, license and one selected implementation file only",
+      "executed": false,
+      "installed": false,
+      "upstream_code_copied_into_runtime": false,
+      "decision": "FUTURE_SOURCE_ADAPTER",
+      "rationale": "Typed findings with source locations; findings seed hypotheses and do not prove exploitability.",
+      "performance_reproduced": false,
+      "read_scope_detail": "README excerpts, root license, and first 72 lines of selected implementation; not a full repository audit"
+    }
+  ]
+}

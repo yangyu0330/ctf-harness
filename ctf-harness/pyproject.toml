@@ -1,6 +1,6 @@
 [project]
 name = "ctf-local-lab"
-version = "0.2.0"
+version = "0.3.0"
 description = "Local challenge artifact analysis and evidence workspace"
 requires-python = ">=3.12,<3.14"
 dependencies = [
