@@ -1,7 +1,11 @@
 # CTF Harness
 
-CTF 대회 준비를 위한 개인 하네스. 현재의 로컬 분석·근거 기록 환경을 출발점으로,
-적은 토큰과 짧은 시간으로 적절한 모델과 도구를 선택하는 워크플로우를 개발한다.
+CTF 대회에서 우승을 노릴 수 있는 개인 하네스를 개발한다. Codex 구독을 이용해 여러 분야의
+문제를 제한 시간·토큰 안에서 풀고, 별도의 연구 모드에서 평가·개선을 반복하는 것이 목표다.
+현재는 로컬 분석·근거 기록과 초기 평가 코드가 준비되어 있으며 실제 대회 성능은 미측정이다.
+
+전체 방향은 [개발 계획](docs/ROADMAP.md), 구성과 흐름은 [전체 설계](docs/DESIGN.md),
+다른 프로젝트를 연결하는 방법은 [외부 기능 통합 계약](docs/ADAPTER-CONTRACT.md)에 정리했다.
 
 ## 현재 상태
 
@@ -70,7 +74,10 @@ v0.3의 [평가·개선 루프](docs/CONTINUOUS-EVALUATION.md)는 Codex 구독�
 
 ## 개발과 평가
 
-- [개발 로드맵](docs/ROADMAP.md): 모델·도구 선택, 분야별 확장, 외부 프로젝트 도입 순서.
+- [개발 계획](docs/ROADMAP.md): 우승을 목표로 한 단계별 산출물·완료 조건과 다음 작업.
+- [전체 설계](docs/DESIGN.md): 대회·연구 모드, 분야별 하네스, 모델 선택, 검증·자체 개선.
+- [외부 기능 통합 계약](docs/ADAPTER-CONTRACT.md): 다른 도구·에이전트의 연결·비교·채택·되돌리기.
+- [현재 평가·개선 루프](docs/CONTINUOUS-EVALUATION.md): v0.3 구현 범위와 CLI 사용법.
 - [드림핵 평가 설계](docs/BENCHMARK.md): 0단계부터의 재현 가능한 비교와 측정 항목.
 - [기존 외부 자료 목록](ctf-harness/GITHUB_KNOWLEDGE.md).
 - [출처와 라이선스](ctf-harness/THIRD_PARTY.md).
