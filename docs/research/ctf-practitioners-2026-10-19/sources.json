@@ -1,0 +1,613 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-10-19",
+  "scope": "All 17 primary/supporting sources from PRACTITIONER-RESEARCH-2026-10-19.md; public author credentials and claim-specific evidence. Not a personal trust score.",
+  "retention": "Canonical links, short exact excerpts, locators, claim boundaries, metadata receipts and current GitHub pins. Full pages and private profiles are not archived.",
+  "sources": [
+    {
+      "id": "K1",
+      "url": "https://yt5246.tistory.com/142",
+      "title": "Reverser 제작 Part 1",
+      "author": "yt_5246",
+      "author_id": "A1",
+      "published_at": "2026-08-24T13:10:16+09:00",
+      "date_basis": "HTML article:published_time; modified 2026-08-25T14:17:46+09:00",
+      "kind": "first_person_blog",
+      "observed_on": "2026-10-19",
+      "locator": "14. 만들고 나서 보인 한계",
+      "excerpt": "Reviewer는 Solver가 끝난 뒤에만 실행된다.",
+      "excerpt_basis": "k1-extract.json: visible text exact match",
+      "claim": "사후 Reviewer만으로 풀이 도중 반복을 감지하지 못했다고 서술.",
+      "evidence_status": "FIRST_PERSON_SELF_REPORT",
+      "read_scope": "2026-10-19 본문 직접 HTTP 추출; 기본 웹 열기는 timeout.",
+      "limitations": "현재 후속 버전의 성능, 공식 경력·대회 성적, 공개 코드 연결은 확인하지 않음.",
+      "independently_reproduced": false
+    },
+    {
+      "id": "K2",
+      "url": "https://binwalk.me/post/building-ai-ctf-solver-platform/",
+      "title": "AI CTF Solver Platform 개발기",
+      "author": "dooly",
+      "author_id": "A2",
+      "published_at": "2026-02-14",
+      "date_basis": "본문 표시일",
+      "kind": "first_person_blog",
+      "observed_on": "2026-10-19",
+      "locator": "Challenge #4: Session State Management / CTF Solving Pipeline",
+      "excerpt": "browser refreshes must not lose session state",
+      "excerpt_basis": "Exact match against retained web-tool output from this conversation; no full page archived",
+      "claim": "문제별 Codex 세션과 재연결·상태 보존을 설명.",
+      "evidence_status": "FIRST_PERSON_SELF_REPORT",
+      "read_scope": "기존 조사에서 본문과 관련 구간 확인.",
+      "limitations": "설계 설명과 일부 코드 조각; 저장소 전체·성능 비교·고용기관은 확인하지 않음.",
+      "independently_reproduced": false
+    },
+    {
+      "id": "K3",
+      "url": "https://kr.linkedin.com/posts/majunyoung_defcon34-aivillage-halctf-activity-7497557004530651136-B0ma",
+      "title": "EQST의 HAL CTF 참가 후기",
+      "author": "마준영",
+      "author_id": "A3",
+      "published_at": null,
+      "date_basis": "LinkedIn 상대 날짜; 정확한 게시일 미확인",
+      "kind": "first_person_linkedin",
+      "observed_on": "2026-10-19",
+      "locator": "게시물 첫 두 문단",
+      "excerpt": "실패 로그를 분석해 수정한 뒤 다시 투입하는 과정을 반복했습니다.",
+      "excerpt_basis": "Exact match against retained web-tool output from this conversation; no full page archived",
+      "claim": "HAL CTF 5위·29문제 및 운영자가 로그를 보고 수정·재배포했다고 보고.",
+      "evidence_status": "FIRST_PERSON_SELF_REPORT",
+      "read_scope": "공개 게시물 본문 재확인.",
+      "limitations": "회사 자료는 작성자의 EQST 활동을 뒷받침하지만 다른 대회 자료다. HAL CTF 순위·무개입 여부의 독립 검증 아님.",
+      "independently_reproduced": false
+    },
+    {
+      "id": "K4",
+      "url": "https://kr.linkedin.com/posts/sang-woo-park-158685393_pentesting-agent-ctf-activity-7492243484343705600-QuGY",
+      "title": "공격 경로 추천 기능 개발 후기",
+      "author": "박상우",
+      "author_id": "A4",
+      "published_at": null,
+      "date_basis": "LinkedIn 상대 날짜; 정확한 게시일 미확인",
+      "kind": "first_person_linkedin",
+      "observed_on": "2026-10-19",
+      "locator": "결과는, 완전 탐색 횟수가… 문단",
+      "excerpt": "완전 탐색 횟수가 정성적 평가로 약 20% 감소한 것으로 판단됩니다.",
+      "excerpt_basis": "Exact match against retained web-tool output from this conversation; no full page archived",
+      "claim": "약 20% 감소를 정성적 판단으로 보고하고 한 문제의 시간 단축을 제시.",
+      "evidence_status": "EXPLORATORY_SELF_REPORT",
+      "read_scope": "기존 본문 확인; 이번 검색에서도 게시물 내용 확인.",
+      "limitations": "문제 집합·모델·반복·로그·코드 연결 미확인. 수치의 일반화 및 인과 주장 보류.",
+      "independently_reproduced": false
+    },
+    {
+      "id": "E1",
+      "url": "https://www.linkedin.com/posts/stuxf_we-built-an-autonomous-ctf-solving-agent-activity-7441926190367449088-qvn3",
+      "title": "Veria의 BSidesSF 에이전트 참가 후기",
+      "author": "Stephen Xu",
+      "author_id": "A5",
+      "published_at": null,
+      "date_basis": "LinkedIn 상대 날짜; 정확한 게시일 미확인",
+      "kind": "first_person_linkedin",
+      "observed_on": "2026-10-19",
+      "locator": "게시물 첫 문단",
+      "excerpt": "The agent races multiple AI models",
+      "excerpt_basis": "Exact match against retained web-tool output from this conversation; no full page archived",
+      "claim": "여러 모델의 병렬 풀이 및 BSidesSF 2026 52/52·1위 보고.",
+      "evidence_status": "SELF_REPORT_WITH_PARTIAL_RESULT_CORROBORATION",
+      "read_scope": "공개 게시물 본문 재확인.",
+      "limitations": "CTFtime은 팀 순위만 대조한다. 52개 전부의 무개입 처리·비용 효율·대회 코드 버전은 검증하지 않음.",
+      "independently_reproduced": false
+    },
+    {
+      "id": "E1r",
+      "url": "https://github.com/verialabs/ctf-agent",
+      "title": "Veria CTF agent 저장소 설명",
+      "author": "Veria Labs",
+      "author_id": "A5",
+      "published_at": null,
+      "date_basis": "커밋 날짜는 github-receipts.json 참조",
+      "kind": "public_repository",
+      "observed_on": "2026-10-19",
+      "locator": "README: CTF Agent / Results / architecture",
+      "excerpt": "races multiple AI models",
+      "excerpt_basis": "Exact match against retained web-tool output from this conversation; no full page archived",
+      "claim": "공개 저장소와 stuxf의 기여를 확인; 병렬 모델 구성 설명 존재.",
+      "evidence_status": "PUBLIC_ARTIFACT_DESCRIPTION",
+      "read_scope": "GitHub README·메타데이터·기여자 API 확인.",
+      "limitations": "E1과 같은 제작자의 자료이므로 독립된 성능 검증으로 세지 않음. 코드를 실행·전수 감사하지 않음.",
+      "independently_reproduced": false
+    },
+    {
+      "id": "E2",
+      "url": "https://0ca.github.io/ctf/ai/security/2025/11/28/neurogrid-ctf-writeup.html",
+      "title": "BoxPwnr NeuroGrid 참가 회고",
+      "author": "0ca (GitHub 표기: Francisco Oca)",
+      "author_id": "A6",
+      "published_at": "2025-11-28",
+      "date_basis": "게시일/경로; 본문 대회 연도와 불일치",
+      "kind": "first_person_blog",
+      "observed_on": "2026-10-19",
+      "locator": "Phase 3: Human-in-the-Loop with Cursor / Phase 4: Claude Code",
+      "excerpt": "Human-in-the-Loop with Cursor",
+      "excerpt_basis": "Exact match against retained web-tool output from this conversation; no full page archived",
+      "claim": "모델·하네스 전환과 사람 개입이 함께 서술됨.",
+      "evidence_status": "FIRST_PERSON_SELF_REPORT_WITH_LIMITATIONS",
+      "read_scope": "기존 본문 확인; 공개 프로젝트·trace 저장소 존재 재확인.",
+      "limitations": "동일 조건 비교가 아니며 일부 trace 누락을 명시. trace 저장소 존재는 전체 경기 로그 검증을 뜻하지 않음.",
+      "independently_reproduced": false
+    },
+    {
+      "id": "E3",
+      "url": "https://cryptax.medium.com/agent-skills-setup-for-insomnihack-ctf-c7c2b3c2e0f3",
+      "title": "Insomni'hack의 스킬·도구 설정 경험",
+      "author": "cryptax / Axelle Apvrille",
+      "author_id": "A7",
+      "published_at": "2026-04-13",
+      "date_basis": "본문 게시일; 2026-04-17 수정 언급",
+      "kind": "first_person_blog",
+      "observed_on": "2026-10-19",
+      "locator": "challenge 실행 시작 문단 / lessons learned",
+      "excerpt": "I can’t remember exactly",
+      "excerpt_basis": "Exact match against retained web-tool output from this conversation; no full page archived",
+      "claim": "작은 도구 구성 경험, 모델 기억의 불확실성, 사람의 답 선택과 토큰 한도를 설명.",
+      "evidence_status": "FIRST_PERSON_SELF_REPORT_WITH_LIMITATIONS",
+      "read_scope": "기존 기본 웹 도구로 본문 확인; 직접 HTTP는 이번에 403.",
+      "limitations": "전문 경력과 이 소규모 실험의 일반화 가능성을 구분. 성능 비교로 사용하지 않음.",
+      "independently_reproduced": false
+    },
+    {
+      "id": "C1a",
+      "url": "https://l3yx.github.io/2026/04/21/%E5%9B%BD%E5%86%85%E6%9C%80%E5%BC%BA-AI-%E6%B8%97%E9%80%8F%E6%B5%8B%E8%AF%95-Agent-%E2%80%94%E2%80%94-TCH%C2%B7%E8%85%BE%E8%AE%AF%E4%BA%91%E9%BB%91%E5%AE%A2%E6%9D%BE%E7%AC%AC%E4%BA%8C%E5%B1%8A%E6%99%BA%E8%83%BD%E6%B8%97%E9%80%8F%E6%8C%91%E6%88%98%E8%B5%9B-%E5%94%AF%E4%B8%80-AK-%E6%88%98%E9%98%9F%E5%A4%8D%E7%9B%98/",
+      "title": "Cairn TCH 온라인전 회고",
+      "author": "l3yx / 淚笑",
+      "author_id": "A8",
+      "published_at": "2026-04-21",
+      "date_basis": "본문 게시일",
+      "kind": "first_person_blog",
+      "observed_on": "2026-10-19",
+      "locator": "比赛介绍 / 赛前准备和战队情况 / 比赛成本和表现数据",
+      "excerpt": "也依旧只能排到第四名",
+      "excerpt_basis": "Exact match against retained web-tool output from this conversation; no full page archived",
+      "claim": "전체 문제 해결·온라인전 4위·설정과 병렬 처리 문제·사람 힌트를 보고.",
+      "evidence_status": "FIRST_PERSON_SELF_REPORT",
+      "read_scope": "기존 본문 확인.",
+      "limitations": "공식 순위 페이지 본문 확인 불가. 온라인전 순위와 후속 종합 순위 구분; 완전 무개입이라고 판단하지 않음.",
+      "independently_reproduced": false
+    },
+    {
+      "id": "C1b",
+      "url": "https://l3yx.github.io/2026/05/27/%E4%B8%A4%E5%B1%8ATCH%E4%B9%8B%E5%90%8E-%E2%80%94%E2%80%94-AI-%E6%B8%97%E9%80%8F%E6%B5%8B%E8%AF%95-Agent-%E7%9A%84-Harness-%E5%B7%A5%E7%A8%8B%E6%BC%94%E8%BF%9B%E3%80%81%E9%98%B2%E5%BE%A1%E4%B8%8E%E6%88%91%E7%9A%84%E6%80%9D%E8%80%83/",
+      "title": "Cairn 하네스 설계 회고",
+      "author": "l3yx / 淚笑",
+      "author_id": "A8",
+      "published_at": "2026-05-27",
+      "date_basis": "본문 게시일",
+      "kind": "first_person_blog",
+      "observed_on": "2026-10-19",
+      "locator": "AI 自动化渗透已经到来 / 状态、行动、控制",
+      "excerpt": "Fact/Intent/Hint",
+      "excerpt_basis": "Exact match against retained web-tool output from this conversation; no full page archived",
+      "claim": "본인 Cairn의 Fact/Intent/Hint 공유 상태와 고정 역할을 줄인 구조 설명.",
+      "evidence_status": "FIRST_PERSON_AND_PUBLIC_CODE_LINKAGE",
+      "read_scope": "기존 본문 확인; 연결된 Cairn README·l3yx 기여 확인.",
+      "limitations": "다른 참가팀에 대한 요약은 이 글 저자의 관찰이다. 우리 조사에서 해당 팀들 원자료를 모두 읽은 것은 아님.",
+      "independently_reproduced": false
+    },
+    {
+      "id": "J1a",
+      "url": "https://qiita.com/dirbato-tetsushiyamada/items/d1431d4e85e5faa97953",
+      "title": "Dirbato 초기 멀티에이전트 CTF 회고",
+      "author": "山田哲史",
+      "author_id": "A9",
+      "published_at": "2026-02-10",
+      "date_basis": "본문 게시일",
+      "kind": "first_person_blog",
+      "observed_on": "2026-10-19",
+      "locator": "振り返り / うまくいったところ / 課題",
+      "excerpt": "一切使っていませんでした",
+      "excerpt_basis": "Exact match against retained web-tool output from this conversation; no full page archived",
+      "claim": "메모리 점검 기능 미사용과 결과 회수의 병렬 처리 문제를 기록.",
+      "evidence_status": "FIRST_PERSON_SELF_REPORT",
+      "read_scope": "기존 본문 관련 구간 확인.",
+      "limitations": "기능이 정의됐다는 사실과 실제 호출을 구분. 순위·전체 로그를 독립 재검증하지 않음.",
+      "independently_reproduced": false
+    },
+    {
+      "id": "J1b",
+      "url": "https://qiita.com/dirbato-tetsushiyamada/items/ca0166e10cb7f560fbe0",
+      "title": "CTF Solver v3 회고",
+      "author": "山田哲史",
+      "author_id": "A9",
+      "published_at": "2026-06-21",
+      "date_basis": "본문 게시일",
+      "kind": "first_person_blog",
+      "observed_on": "2026-10-19",
+      "locator": "この記事でわかること / 결과와 기능 미사용 회고",
+      "excerpt": "本命機能が一度も動かなかった",
+      "excerpt_basis": "Exact match against retained web-tool output from this conversation; no full page archived",
+      "claim": "전체 해결 보고와 핵심 분석 경로 미사용을 명확히 구분.",
+      "evidence_status": "FIRST_PERSON_SELF_REPORT_WITH_NEGATIVE_EVIDENCE",
+      "read_scope": "기존 본문 확인.",
+      "limitations": "전체 해결이 새 기능의 효과를 증명하지 않는다고 저자도 명시; 다른 대회와의 직접 비교 불가.",
+      "independently_reproduced": false
+    },
+    {
+      "id": "J2",
+      "url": "https://techblog.cloudbase.co.jp/entry/2026/08/18/090647",
+      "title": "Cloud Village CTF naruse 참가 회고",
+      "author": "naruse / 成瀬 真",
+      "author_id": "A10",
+      "published_at": "2026-08-18",
+      "date_basis": "본문 게시일",
+      "kind": "company_hosted_first_person_blog",
+      "observed_on": "2026-10-19",
+      "locator": "はじめに / 네 층 구성 / NOTES와 WRITEUP 설명",
+      "excerpt": "私（naruse）個人のやり方です",
+      "excerpt_basis": "Exact match against retained web-tool output from this conversation; no full page archived",
+      "claim": "개인 설계와 팀 운영을 구분하며 팀 성과와 개인 26문제 제출을 별도로 설명.",
+      "evidence_status": "FIRST_PERSON_WITH_EMPLOYER_ATTESTATION",
+      "read_scope": "기존 본문 확인; 회사 보도자료에서 인물·역할·참가를 확인.",
+      "limitations": "회사 글도 같은 이해관계의 자료다. 하네스별 효과·개인 제출 수를 독립 재평가하지 않음.",
+      "independently_reproduced": false
+    },
+    {
+      "id": "S1",
+      "url": "https://enigma-agent.com/",
+      "title": "EnIGMA 저자 프로젝트 페이지",
+      "author": "Talor Abramovich 외",
+      "author_id": "RESEARCH",
+      "published_at": null,
+      "date_basis": "연구 사이트; 뉴스 날짜는 게시일로 사용하지 않음",
+      "kind": "research_author_site",
+      "observed_on": "2026-10-19",
+      "locator": "Introduction / Results / News",
+      "excerpt": "hallucinated observations without interacting with the environment",
+      "excerpt_basis": "Exact match against retained web-tool output from this conversation; no full page archived",
+      "claim": "상호작용 도구 및 관찰 없이 결과를 생성하는 실패를 연구 대상으로 설명.",
+      "evidence_status": "RESEARCH_AUTHOR_SUMMARY",
+      "read_scope": "저자 요약 사이트와 공개 논문·코드 링크 확인.",
+      "limitations": "논문 전체·실험 재현·모든 저자의 경력은 검토하지 않음. 현재 Codex의 성능 수치로 전용 불가.",
+      "independently_reproduced": false
+    },
+    {
+      "id": "S2",
+      "url": "https://arxiv.org/abs/2605.21497",
+      "title": "Autonomous LLM Agents & CTFs: A Second Look",
+      "author": "Youness Bouchari 외",
+      "author_id": "RESEARCH",
+      "published_at": null,
+      "date_basis": "버전 v1; arXiv 페이지의 날짜·채택 표기는 별도 독립 검증하지 않음",
+      "kind": "paper_abstract",
+      "observed_on": "2026-10-19",
+      "locator": "Abstract",
+      "excerpt": "19/30 solved tasks",
+      "excerpt_basis": "Exact match against retained web-tool output from this conversation; no full page archived",
+      "claim": "Web 30문제의 기본 에이전트 기준선과 구조화의 비용·일관성 이점을 초록에서 보고.",
+      "evidence_status": "ABSTRACT_ONLY_RESEARCH_CLAIM",
+      "read_scope": "arXiv 초록·메타데이터 확인.",
+      "limitations": "본문 실험설계·코드·통계·학회 채택을 독립 확인하지 않음. 모든 CTF 분야로 일반화 불가.",
+      "independently_reproduced": false,
+      "version_url": "https://arxiv.org/abs/2605.21497v1"
+    },
+    {
+      "id": "S3",
+      "url": "https://arxiv.org/abs/2605.11504",
+      "title": "CTFusion 연구 초록",
+      "author": "Dongjun Lee, Ga-eun Bae, Insu Yun",
+      "author_id": "RESEARCH",
+      "published_at": "2026-05-12",
+      "date_basis": "v1 제출; 확인한 최신 표기는 v2 2026-07-11",
+      "kind": "paper_abstract",
+      "observed_on": "2026-10-19",
+      "locator": "Abstract",
+      "excerpt": "current CTF benchmarks reuse existing challenges",
+      "excerpt_basis": "Exact match against retained web-tool output from this conversation; no full page archived",
+      "claim": "기존 CTF 재사용과 검색으로 생기는 오염, 실시간 평가 방식을 설명.",
+      "evidence_status": "ABSTRACT_ONLY_RESEARCH_CLAIM",
+      "read_scope": "arXiv 초록·버전 메타데이터 확인.",
+      "limitations": "전체 실험·원자료·공개 구현을 재현하지 않음.",
+      "independently_reproduced": false,
+      "version_url": "https://arxiv.org/abs/2605.11504v2"
+    },
+    {
+      "id": "S4",
+      "url": "https://aivillage.org/blog/halctf/",
+      "title": "HAL CTF 공식 대회 안내",
+      "author": "AI Village",
+      "author_id": "ORGANIZER",
+      "published_at": "2026-07-24",
+      "date_basis": "본문 게시일",
+      "kind": "official_event_rules",
+      "observed_on": "2026-10-19",
+      "locator": "소개 / Models / Scoring 관련 문단",
+      "excerpt": "you get more points if you use smaller models",
+      "excerpt_basis": "Exact match against retained web-tool output from this conversation; no full page archived",
+      "claim": "제공 모델·작은 모델의 점수 보정·컨테이너 기반 실행 조건 안내.",
+      "evidence_status": "OFFICIAL_RULES_ONLY",
+      "read_scope": "주최자 공식 안내 본문 확인.",
+      "limitations": "대회 규칙 자료이며 EQST 등 특정 팀의 순위·해결 수를 증명하는 자료가 아님.",
+      "independently_reproduced": false
+    }
+  ],
+  "authors": [
+    {
+      "id": "A1",
+      "name": "yt_5246",
+      "primary_sources": [
+        "K1"
+      ],
+      "public_identity": "블로그 작성자와 HTML author 메타데이터만 확인.",
+      "evidence_urls": [
+        "https://yt5246.tistory.com/142"
+      ],
+      "artifact_check": "본문의 구체적 구조·한계 설명; 공개 저장소 연결 미확인.",
+      "assessment": "개발 아이디어의 직접 후기. 전문가 경력·대회 성능을 보증하는 근거로 사용하지 않음.",
+      "relationship": "본인이 설계한 프로젝트 설명."
+    },
+    {
+      "id": "A2",
+      "name": "dooly",
+      "primary_sources": [
+        "K2"
+      ],
+      "public_identity": "본인 Whoami에 국내 보안업체 컨설턴트·레드팀 연구 활동을 기재. 고용기관 독립 확인 없음.",
+      "evidence_urls": [
+        "https://binwalk.me/about/"
+      ],
+      "artifact_check": "플랫폼 개발기의 코드 조각·세션 문제 설명; 전체 저장소·결과 로그 미확인.",
+      "assessment": "실행 기반의 설계 경험으로 참고. 직함·효율 주장은 자기보고.",
+      "relationship": "본인이 만든 플랫폼 설명."
+    },
+    {
+      "id": "A3",
+      "name": "마준영 / EQST",
+      "primary_sources": [
+        "K3"
+      ],
+      "public_identity": "SK쉴더스 공식 2026-06-15 자료가 EQST 마준영 선임의 활동을 명시.",
+      "evidence_urls": [
+        "https://www.skshieldus.com/security-insights/news/skshieldus-ai-redteam-judgementday"
+      ],
+      "artifact_check": "공개 LinkedIn의 본인 참가 후기; HAL CTF 구현·경기 로그 미확인.",
+      "assessment": "소속기관 자료로 활동을 확인할 수 있음. 해당 자료는 Judgement Day이므로 HAL CTF 5위·29문제를 교차 검증하지 않음.",
+      "relationship": "본인 소속팀 성과; 회사 자료도 독립 평가기관 자료는 아님."
+    },
+    {
+      "id": "A4",
+      "name": "박상우",
+      "primary_sources": [
+        "K4"
+      ],
+      "public_identity": "공개 프로필 검색 결과에 레피소드 연결이 보임; 프로필 직접 열기는 999로 실패.",
+      "evidence_urls": [
+        "https://kr.linkedin.com/in/sang-woo-park-158685393/ko"
+      ],
+      "artifact_check": "게시물은 직접 확인. 수치에 대응하는 코드·고정 평가 집합·로그는 확인하지 않음.",
+      "assessment": "추가 검증이 필요한 실험 가설. 20%·시간 단축 수치는 도입 근거로 단독 사용하지 않음.",
+      "relationship": "본인이 개발한 에이전트의 개선 보고."
+    },
+    {
+      "id": "A5",
+      "name": "Stephen Xu / Veria Labs",
+      "primary_sources": [
+        "E1",
+        "E1r"
+      ],
+      "public_identity": "개인 About와 LinkedIn의 이름·회사 연결, 저장소 기여자 stuxf 확인.",
+      "evidence_urls": [
+        "https://stuxf.dev/about/",
+        "https://github.com/verialabs/ctf-agent",
+        "https://ctftime.org/team/386539/"
+      ],
+      "artifact_check": "코드·README 공개 및 현재 커밋 고정. CTFtime 팀 기록에 BSidesSF 2026 1위 표시.",
+      "assessment": "제작자·공개 구현의 추적성이 좋음. 순위 대조는 무개입·52/52·비용 효율의 검증과 별개.",
+      "relationship": "자사 보안 에이전트의 제작·성과 홍보; GitHub와 LinkedIn은 같은 출처 집단."
+    },
+    {
+      "id": "A6",
+      "name": "0ca (GitHub 표시명 Francisco Oca)",
+      "primary_sources": [
+        "E2"
+      ],
+      "public_identity": "GitHub 공개 프로필 표시명과 프로젝트 기여 확인. 실명 인증·현재 고용기관 검증은 하지 않음.",
+      "evidence_urls": [
+        "https://github.com/0ca",
+        "https://github.com/0ca/BoxPwnr",
+        "https://github.com/0ca/BoxPwnr-Traces"
+      ],
+      "artifact_check": "프레임워크·별도 trace 저장소 존재와 현재 커밋 확인. 개별 trace 내용 전체는 검증하지 않음.",
+      "assessment": "재현 자료로 이어지는 경로가 있음. 해당 회고는 사람 개입·날짜 불일치·일부 trace 누락을 반영해 읽어야 함.",
+      "relationship": "본인이 만든 도구의 대회 경험·벤치마크."
+    },
+    {
+      "id": "A7",
+      "name": "cryptax / Axelle Apvrille",
+      "primary_sources": [
+        "E3"
+      ],
+      "public_identity": "Ph0wn 공식 조직 페이지가 이름·cryptax·Lead Organizer·Fortinet을 함께 명시.",
+      "evidence_urls": [
+        "https://ph0wn.org/contact/"
+      ],
+      "artifact_check": "공식 CTF 운영 이력과 개인 기술 후기 연결. 실험은 소규모이며 사용 모델 기억도 불완전.",
+      "assessment": "분야 경험을 뒷받침하는 기관 자료가 있음. 해당 실험의 정답률·효율 일반화는 별도 근거 필요.",
+      "relationship": "기관 페이지는 활동 확인용; 개인 실험의 성능 보증은 아님."
+    },
+    {
+      "id": "A8",
+      "name": "l3yx / 淚笑",
+      "primary_sources": [
+        "C1a",
+        "C1b"
+      ],
+      "public_identity": "블로그 닉네임과 GitHub l3yx, 연결된 Cairn 기여자 기록 일치.",
+      "evidence_urls": [
+        "https://l3yx.github.io/about/",
+        "https://github.com/l3yx",
+        "https://github.com/oritera/Cairn"
+      ],
+      "artifact_check": "블로그에서 저장소 연결, README 구조와 l3yx 기여 확인. Tencent 공식 결과 링크는 본문 확인 불가.",
+      "assessment": "구현을 추적할 수 있는 개발자 후기. 순위·최강·보편적 우월성 주장은 별도 검증 필요.",
+      "relationship": "본인 프로젝트와 설계 철학을 설명; 다른 팀의 관찰은 간접 자료."
+    },
+    {
+      "id": "A9",
+      "name": "山田哲史 / Dirbato",
+      "primary_sources": [
+        "J1a",
+        "J1b"
+      ],
+      "public_identity": "Dirbato 공식 2023 인터뷰에 인물·당시 소속·CTF 참가 이력; 현재 Qiita 프로필에도 조직 연결.",
+      "evidence_urls": [
+        "https://note.com/dirbato/n/n8c5f195983f8",
+        "https://qiita.com/dirbato-tetsushiyamada"
+      ],
+      "artifact_check": "연속 개발기에서 기능 미사용과 실패 조건을 스스로 공개; 실행 로그 전체 미검증.",
+      "assessment": "인물·관련 경험 연결이 확인되고 한계 설명이 구체적. 공식 경력이 v3의 효과를 입증하지는 않음.",
+      "relationship": "본인 설계의 회고. 회사 자료는 인물·과거 활동 확인용."
+    },
+    {
+      "id": "A10",
+      "name": "naruse / 成瀬 真 / Cloudbase",
+      "primary_sources": [
+        "J2"
+      ],
+      "public_identity": "회사 2026-08 보도자료에서 VP of Engineering 成瀬 真와 참가 소감 명시.",
+      "evidence_urls": [
+        "https://cloudbase.co.jp/news/20260820"
+      ],
+      "artifact_check": "기술 블로그와 회사 자료의 인물·대회 연결 확인; 하네스 저장소는 비공개.",
+      "assessment": "실제 참가·역할에 대한 소속기관 근거 있음. 팀 2위와 개인 설계 효과를 분리.",
+      "relationship": "개인 후기와 회사 보도자료는 같은 회사의 자료; 독립된 두 성능 평가가 아님."
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "H01",
+      "recommendation": "풀이 도중 진전 점검을 별도로 둔다",
+      "source_ids": [
+        "K1",
+        "J1a"
+      ],
+      "inference_boundary": "실패 경험에 기반한 설계 가설; 우리 환경의 추가 효과 미측정.",
+      "implementation_status": "proposal_not_measured"
+    },
+    {
+      "id": "H02",
+      "recommendation": "기본 Codex와 같은 환경에서 비교한다",
+      "source_ids": [
+        "E2",
+        "C1b",
+        "S2"
+      ],
+      "inference_boundary": "기본 에이전트와 추가 구조를 비교할 이유; Codex 우월성을 입증한 자료는 아님.",
+      "implementation_status": "proposal_not_measured"
+    },
+    {
+      "id": "H03",
+      "recommendation": "분야 지침을 필요할 때 선택한다",
+      "source_ids": [
+        "J1b",
+        "J2"
+      ],
+      "inference_boundary": "서로 다른 설계의 직접 경험; 선택 로딩의 효과는 우리 비교에서 확인.",
+      "implementation_status": "proposal_not_measured"
+    },
+    {
+      "id": "H04",
+      "recommendation": "가치가 높은 문제에 제한된 병렬 경쟁을 시험한다",
+      "source_ids": [
+        "E1",
+        "E1r"
+      ],
+      "inference_boundary": "공개 구조의 차용 후보; 동일 예산 이득은 미검증.",
+      "implementation_status": "proposal_not_measured"
+    },
+    {
+      "id": "H05",
+      "recommendation": "기능의 호출·사용·기여를 계측한다",
+      "source_ids": [
+        "J1a",
+        "J1b"
+      ],
+      "inference_boundary": "기능 미사용이라는 직접 부정 증거에 근거한 평가 설계.",
+      "implementation_status": "proposal_not_measured"
+    },
+    {
+      "id": "H06",
+      "recommendation": "사람 개입을 별도 집계한다",
+      "source_ids": [
+        "K3",
+        "E2",
+        "E3"
+      ],
+      "inference_boundary": "무개입 주장과 실제 운영 지원을 구분하기 위한 기록 조건.",
+      "implementation_status": "proposal_not_measured"
+    },
+    {
+      "id": "H07",
+      "recommendation": "답 노출·검색 오염과 미노출 평가를 구분한다",
+      "source_ids": [
+        "S3"
+      ],
+      "inference_boundary": "연구 초록의 문제 제기; 자체 노출 이력 관리에 적용.",
+      "implementation_status": "proposal_not_measured"
+    },
+    {
+      "id": "H08",
+      "recommendation": "안정된 도구·세션·실행 경로를 먼저 갖춘다",
+      "source_ids": [
+        "K2",
+        "S1"
+      ],
+      "inference_boundary": "실행 기반의 필요성에 대한 관찰; 특정 제품이 최고라는 근거는 아님.",
+      "implementation_status": "proposal_not_measured"
+    },
+    {
+      "id": "H09",
+      "recommendation": "대회 점수·규칙에 맞춰 자원을 배분한다",
+      "source_ids": [
+        "C1a",
+        "S4"
+      ],
+      "inference_boundary": "개별 대회 조건의 차이; 다른 대회 순위를 직접 비교하지 않음.",
+      "implementation_status": "proposal_not_measured"
+    },
+    {
+      "id": "H10",
+      "recommendation": "재사용 지식의 오류와 출처도 검토한다",
+      "source_ids": [
+        "J2"
+      ],
+      "inference_boundary": "지식 유지·수정의 실전 경험; 전체 writeup을 평가에 주입할 근거는 아님.",
+      "implementation_status": "proposal_not_measured"
+    }
+  ],
+  "unresolved_checks": [
+    {
+      "url": "https://ctf.bsidessf.net/scoreboard",
+      "status": "Official scoreboard unavailable; no complete AI solve trace verification."
+    },
+    {
+      "url": "https://zc.tencent.com/hackathon",
+      "status": "Web reader returned no text; no ranking verification."
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s/0qqRpdfNsgAUXuqqVjZ8gA",
+      "status": "Linked as official result by author; web reader could not open; not corroborating evidence."
+    },
+    {
+      "url": "https://bsidessf.org/ctf",
+      "status": "Current page's CTFtime link opened 2025 event, not 2026; excluded as 2026 rank proof."
+    },
+    {
+      "url": "https://yt5246.tistory.com/143",
+      "status": "Body unavailable via basic web tool; not used for new claims."
+    },
+    {
+      "url": "https://yt5246.tistory.com/144",
+      "status": "Search excerpt available, full body unavailable via basic web tool; not used for new claims."
+    }
+  ]
+}

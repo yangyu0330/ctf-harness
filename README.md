@@ -78,6 +78,7 @@ v0.3의 [평가·개선 루프](docs/CONTINUOUS-EVALUATION.md)는 Codex 구독�
 - [전체 설계](docs/DESIGN.md): 대회·연구 모드, 분야별 하네스, 모델 선택, 검증·자체 개선.
 - [외부 기능 통합 계약](docs/ADAPTER-CONTRACT.md): 다른 도구·에이전트의 연결·비교·채택·되돌리기.
 - [국내외 개발·대회 후기 조사](docs/PRACTITIONER-RESEARCH-2026-10-19.md): 블로그·LinkedIn 10개 사례와 현재 설계의 검토, 다음 비교 실험 제안.
+- [출처·작성자 검증 기록](docs/SOURCE-AUDIT-2026-10-19.md): 17개 출처의 정확 인용, 공개 경력·구현 연결, 검증 범위와 보존 원장.
 - [현재 평가·개선 루프](docs/CONTINUOUS-EVALUATION.md): v0.3 구현 범위와 CLI 사용법.
 - [드림핵 평가 설계](docs/BENCHMARK.md): 0단계부터의 재현 가능한 비교와 측정 항목.
 - [기존 외부 자료 목록](ctf-harness/GITHUB_KNOWLEDGE.md).
