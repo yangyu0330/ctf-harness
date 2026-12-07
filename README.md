@@ -1,5 +1,13 @@
 # CTF Harness
 
+> **English Overview**
+>
+> **CTF Harness** is an evidence-based AI agent harness for competitive security (CTF) problem solving and continuous evaluation. It combines **17 local MCP tools**, domain-specific static parsers and agent skills (covering 10 security categories and 28 sub-types including Web, Reversing, APK, DWARF, Disk, and Binary formats), structured hypothesis/evidence logging, token/time budget tracking, and offline model-routing evaluation campaigns.
+>
+> - **Stack:** Python (`uv`), MCP server/tools, modular `.agents/skills/` architecture, pytest verification suite
+
+---
+
 CTF 대회에서 우승을 노릴 수 있는 개인 하네스를 개발한다. Codex 구독을 이용해 여러 분야의
 문제를 제한 시간·토큰 안에서 풀고, 별도의 연구 모드에서 평가·개선을 반복하는 것이 목표다.
 현재는 로컬 분석·근거 기록과 초기 평가 코드가 준비되어 있으며 실제 대회 성능은 미측정이다.
